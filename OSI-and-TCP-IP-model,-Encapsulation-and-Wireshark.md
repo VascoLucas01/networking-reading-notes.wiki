@@ -83,13 +83,18 @@ Date: 2023/02/13
 
 **REFERENCES**
 
-https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it
 
-https://www.comptia.org/blog/layers-2-and-3-osi-model
 
-https://academy.hackthebox.com/module/details/34
+1 - https://www.comptia.org/blog/layers-2-and-3-osi-model
 
-Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION
+2 - https://academy.hackthebox.com/module/details/34
+
+3 - Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION
+
+4 - https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it
+
+    The three first references announced above were used to synthesize and explain in the best way what the OSI and TCP/IP model consists of with the definition and explanation of the encapsulation process.
+    The last point to help me in a way that it should be easy to transmit in what wireshark consists of.
 
 
 
