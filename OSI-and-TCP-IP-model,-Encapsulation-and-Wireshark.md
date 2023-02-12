@@ -33,7 +33,7 @@ Date: 2023/02/13
         3. Internet Layer
         4. Link Layer
 
-    This way, TCP/IP is a communication protocol that allows hosts to connect to the Internet. OSI, on the other hand, is a communication gateway between the network and end-users. The OSI model is usually referred to as the reference model beacause of its strict protocol and limitations.
+    This way, TCP/IP is a communication protocol that allows hosts to connect to the Internet. OSI, on the other hand, is a communication gateway between the network and end-users. The OSI model is usually referred to as the reference model because of its strict protocol and limitations.
 
 
 **Encapsulation** 
@@ -45,13 +45,13 @@ Date: 2023/02/13
 
 ![imagem](https://user-images.githubusercontent.com/110473841/218322319-897b4f2d-a30e-4ce2-a605-b997f17e5a8c.png)
 
-    This image shows exactly how this process if encapsulation works.
-    Whenever a system device sends a packet it performs the encapsulation process and when it receives a packet it does exactly the reverse process. That is why, in the **OSI vs TCP/IP models** section says "all seven layers of the OSI model are run through at least twice".
+    This image shows exactly how this process of encapsulation works.
+    Whenever a system device sends a packet it performs the encapsulation process and when it receives a packet it does exactly the reverse process. That is why, in the OSI vs TCP/IP models section says "all seven layers of the OSI model are run through at least twice". Pay atention, this image shows TCP/IP protocol.
 
 
 **Wireshark**
 
-    After understanding the network protocols can be greastly deepened by seeing them in action and it is possible by many tools, such as Wireshark.
+    After understanding the network protocols can be greatly deepened by seeing them in action and it is possible by many tools, such as Wireshark.
     Wireshark is an open-source network protocol analyzer. It allows us to analyse each packet sent and received by our personal computer in detail. 
     With this tool is also possible to filter and drill down into it, zooming in on the root cause of problems, assisting with the network analysis and ultimately security. 
     Wireshark does three important things:
@@ -59,13 +59,13 @@ Date: 2023/02/13
         2. Filtering
         3. Visualization
 
-    Then, I will show through an image of one of my networking projects at my university that runs OSPF protocol how it works:
+    Then, I will show through a sequence of two images of one of my networking projects at my university that runs OSPF protocol how it works:
 
     1.  Network Topology
 
 ![imagem](https://user-images.githubusercontent.com/110473841/218323442-14a8161e-2631-41b6-a2d1-8dc049ea49a6.png)
 
-    It does not matter how complex or not is the topology. The aim of this is to show how Wireshark works and I am going to capture the traffic on the connection between R4 and R3.
+    It does not matter how complex or not it is the topology. The aim of this is to show how Wireshark works and I am going to capture the traffic on the connection between R4 and R3.
 
 
     2. OSPF filtering 
@@ -76,7 +76,7 @@ Date: 2023/02/13
 
     Of course that I just explain one of multiples tools that Wireshark is capable of but I am sure that I will come back for more in the nearly future. Before concluding it is important to mention some limitations:
         1.  It can't help a user who has little understanding of network protocols
-        2.  It can't grab traffic from all of the other systems on the network under normal circmstances
+        2.  It can't grab traffic from all of the other systems on the network under normal circumstances
         3.  It is not an intrusion detection system
         4.  It can't help with decrytion with regards to encrypted traffic.
 
@@ -93,7 +93,7 @@ Date: 2023/02/13
 
 4 - https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it
 
-    The three first references announced above were used to synthesize and explain in the best way what the OSI and TCP/IP model consists of with the definition and explanation of the encapsulation process.
+    The first three references announced above were used to synthesize and explain in the best way what the OSI and TCP/IP model consists of with the definition and explanation of the encapsulation process.
     The last point to help me in a way that it should be easy to transmit in what wireshark consists of.
 
 
