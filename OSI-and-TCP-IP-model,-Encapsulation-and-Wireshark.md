@@ -17,7 +17,7 @@ Date: 2023/02/13
         6. Data Link Layer    (transport oriented)
         7. Physical Layer
     
-    Application Layer : controls the input and output of data and provides the application functions.
+    **Application Layer** : controls the input and output of data and provides the application functions.
     Presentation Layer: transfer the system-dependent presentation of data into a form independent of the application.
     Session Layer     : controls the logical connection between two systems and prevents, for example, connection breakdowns or other problems.
     Transport Layer   : is used for end-to-end control of the transfered data. The transport layer can detect and avoid congestion situations and segment data streams.
@@ -36,7 +36,7 @@ Date: 2023/02/13
     This way, TCP/IP is a communication protocol that allows hosts to connect to the Internet. OSI, on the other hand, is a communication gateway between the network and end-users. The OSI model is usually referred to as the reference model beacause of its strict protocol and limitations.
 
 
-** Encapsulation ** 
+**Encapsulation** 
 
     Indeed, the purpose of encapsulation is to ensure that the data being transmitted is well-structured. Each layer performs encapsulation, adding its own header information to the data being transmitted.
     For example, the application layer message and the transport layer header information together constitute the transport layer segment (if it is using TCP, datagram if it is using UDP). The transport layer then passes the segment to the network layer, which adds its header information, creating a network layer packet and so forth until reaches the physical layer.
@@ -49,7 +49,7 @@ Date: 2023/02/13
     Whenever a system device sends a packet it performs the encapsulation process and when it receives a packet it does exactly the reverse process. That is why, in the **OSI vs TCP/IP models** section says "all seven layers of the OSI model are run through at least twice".
 
 
-** Wireshark **
+**Wireshark**
 
     After understanding the network protocols can be greastly deepened by seeing them in action and it is possible by many tools, such as Wireshark.
     Wireshark is an open-source network protocol analyzer. It allows us to analyse each packet sent and received by our personal computer in detail. 
@@ -81,7 +81,7 @@ Date: 2023/02/13
         4.  It can't help with decrytion with regards to encrypted traffic.
 
 
-** REFERENCES **
+**REFERENCES**
 
 https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it
 
