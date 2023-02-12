@@ -17,7 +17,7 @@ Date: 2023/02/13
         6. Data Link Layer    (transport oriented)
         7. Physical Layer
     
-    **Application Layer** : controls the input and output of data and provides the application functions.
+    Application Layer : controls the input and output of data and provides the application functions.
     Presentation Layer: transfer the system-dependent presentation of data into a form independent of the application.
     Session Layer     : controls the logical connection between two systems and prevents, for example, connection breakdowns or other problems.
     Transport Layer   : is used for end-to-end control of the transfered data. The transport layer can detect and avoid congestion situations and segment data streams.
