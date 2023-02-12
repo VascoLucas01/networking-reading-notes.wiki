@@ -4,7 +4,7 @@ Date: 2023/02/13
     Finally, I will talk about what Wireshark consists of, what purpose it is used for and some of its limitations.
 
 
-** OSI vs TCP/IP models ** 
+**OSI vs TCP/IP models** 
 
     The Open Systems Interconnection model, known as **OSI model**, proposed by the International Organization for Standardization (ISO), shows that the Internet can be organized in seven layers through which computer systems, such us, personal computers, routers, switches, servers and, so forth, use to communicate. 
     The main reason or goal in defining the OSI model was to create a reference to all systems so that it enables the communication between different systems and different devices.
