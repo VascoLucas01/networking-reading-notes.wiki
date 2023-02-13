@@ -23,7 +23,7 @@ Date: 2023/02/13
     Session Layer     : controls the logical connection between two systems and prevents, for example, connection breakdowns or other problems.
     Transport Layer   : is used for end-to-end control of the transfered data. The transport layer can detect and avoid congestion situations and segment data streams.
     Network Layer     : connections are established in circuit-switched networks, and data packets are forwarded in packet-switched networks. Data is transmitted over the entire network from the sender to the receiver.
-    Data Link Layer   : enable reliable and error-free transmissions on the respective medium. For this purpose, the bitstreams from layer 1 are divided into blocks or frames.
+    Data Link Layer   : enable reliable and error-free (CRC) transmissions on the respective medium. For this purpose, the bitstreams from layer 1 are divided into blocks or frames.
     Physical Layer    : the transmission techniques used are, for example, electrical signals, optical signals, or eletromagnetic waves. Through layer 1, the transmission takes place on wired or wireless transmission lines.
 
 
