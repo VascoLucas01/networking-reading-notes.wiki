@@ -1,7 +1,8 @@
 Date: 2023/02/13
 
-    Initially, I will talk about the OSI model and its importance in understanding the Internet with a short description and demonstration of how the encapsulation works based on a documentation that I consider very good and which I used to study in my first days when I touched computer networks.
-    Finally, I will talk about what Wireshark consists of, what purpose it is used for and some of its limitations.
+    Initially, I will talk about the OSI model and its importance in understanding the Internet with a brief description and demonstration of how the encapsulation works based on a documentation that I consider it quite interesting and which I used to study during my first days when I touched computer networks.
+    Then, I will talk about what Wireshark consists of, what purpose it is used for and some of its limitations by showing an example with OSPF protocol.
+    Finally, I decided to show for the most curious people another example of capturing packets with Wireshark but with the well-known "message digest authentication" to see how Wireshark behaves with encryption.
 
 
 **OSI vs TCP/IP models** 
@@ -36,6 +37,10 @@ Date: 2023/02/13
     This way, TCP/IP is a communication protocol that allows hosts to connect to the Internet. OSI, on the other hand, is a communication gateway between the network and end-users. The OSI model is usually referred to as the reference model because of its strict protocol and limitations.
 
 
+![imagem](https://user-images.githubusercontent.com/110473841/218504706-0b9cac16-0fbc-45b8-a67b-8d5a4988901e.png)
+
+
+
 **Encapsulation** 
 
     Indeed, the purpose of encapsulation is to ensure that the data being transmitted is well-structured. Each layer performs encapsulation, adding its own header information to the data being transmitted.
@@ -46,7 +51,7 @@ Date: 2023/02/13
 ![imagem](https://user-images.githubusercontent.com/110473841/218322319-897b4f2d-a30e-4ce2-a605-b997f17e5a8c.png)
 
     This image shows exactly how this process of encapsulation works.
-    Whenever a system device sends a packet it performs the encapsulation process and when it receives a packet it does exactly the reverse process. That is why, in the OSI vs TCP/IP models section says "all seven layers of the OSI model are run through at least twice". Pay atention, this image shows TCP/IP protocol.
+    Whenever a system device sends a packet it performs the encapsulation process and when it receives a packet it does exactly the reverse process. That is why, in the OSI vs TCP/IP models section says "all seven layers of the OSI model are run through at least twice". 
 
 
 **Wireshark**
@@ -81,6 +86,47 @@ Date: 2023/02/13
         4.  It can't help with decrytion with regards to encrypted traffic.
 
 
+**Message-Digest Authentication With Wireshark**
+
+
+As stated above the following information is for curious people. 
+Using the same topology showed above it was decided to configure the message-digest authentication on routers R9 (interface g1/0), R10 (interface g1/0) and R2 (interface g3/0) and capture in the interface g1/0 of R9.
+
+![imagem](https://user-images.githubusercontent.com/110473841/218512582-da07eb29-ec51-4da4-a82d-f941b91590cd.png)
+
+Example of configuration in R9:
+
+R9(config-if)#ip ospf message-digest-key 10 md5 cisco
+
+
+Before going further let's discussed a little bit about what message-digest authentication consists of. For this I decided to cite a bit of information from Cisco documentation (see REFERENCES).
+
+
+"You can enable authentication in OSPF in order to exchange routing update information in a secure manner. OSPF authentication can either be none (or null), simple, or MD5. The authentication method "none" means that no authentication is used for OSPF and it is the default method. With simple authentication, the password goes in clear-text over the network. With MD5 authentication, the password does not pass over the network. MD5 is a message-digest algorithm specified in RFC 1321. MD5 is considered the most secure OSPF authentication mode. When you configure authentication, you must configure an entire area with the same type of authentication."
+
+It is importante to say and outline that it is just an example to show how Wireshark behaves with encryption. This is extra information.
+
+Back to what matters I used here MD5 authentication.
+
+Let's see, finally, what happens when there is no configuration of MD5.
+
+![imagem](https://user-images.githubusercontent.com/110473841/218514328-2e4224bc-0af4-4176-ba97-4cf66dc5393e.png)
+
+Both the fields “Auth Type” and “Auth Data” have the values Null and none, respectively, which means that 
+is not running authentication in g1/0 interface from R9.
+
+After analysing what is happening when there is no configuration, it is time to show what happens when 
+there is Message-Digest Authentication. 
+
+![imagem](https://user-images.githubusercontent.com/110473841/218514677-870e4bbd-2353-4e0e-aa5c-ce31365b15ca.png)
+
+It can be seen some differences such as the values in “Auth Type” and more four fields, “Auth 
+Crypt Key”, “Auth Crypt Data Length”, “Auth Crypt Sequence Number” and “Auth Crypt Data”.
+
+From this last image the limitation mentioned above is visible "4.  It can't help with decrytion with regards to encrypted traffic" since we cannot know the content of the message since it is encrypted.
+
+
+
 **REFERENCES**
 
 
@@ -93,8 +139,11 @@ Date: 2023/02/13
 
 4 - https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it
 
+5 - https://www.cisco.com/c/en/us/support/docs/ip/open-shortest-path-first-ospf/13697-25.html
+
     The first three references announced above were used to synthesize and explain in the best way what the OSI and TCP/IP model consists of with the definition and explanation of the encapsulation process.
-    The last point to help me in a way that it should be easy to transmit in what wireshark consists of.
+    The fourth point to help me in a way that it should be easy to transmit in what wireshark consists of.
+    The last point for extra information.
 
 
 
