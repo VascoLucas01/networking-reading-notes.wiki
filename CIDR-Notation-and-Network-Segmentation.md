@@ -31,6 +31,11 @@ destination address is inside the organization, only the leading x bits of the a
 
     Is it finally scalable? What if there are 50 VLANs?
 
+    We would need 50 separate ethernet cables going between these two switches. Although that functionally could be used, it certainly adds a lot of additional overhead and uses a lot of interfaces on each switch. 
+    So, the answer is no, it is not very scale.
+
+    
+
 
 
 
