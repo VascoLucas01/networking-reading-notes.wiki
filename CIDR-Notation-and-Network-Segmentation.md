@@ -24,11 +24,11 @@ destination address is inside the organization, only the leading x bits of the a
     
     Answer: Of course not.
 
-    Here, it is where 
+    In fact, it would make a lot more sense if we could combine these switches together (just one switch), but still maintain the separation between the two networks. This task is accomplish with Virtual Local Area Networks (VLANs). This maintains separation of the broadcast domains.  Let's see the Figure above.
 
 ![imagem](https://user-images.githubusercontent.com/110473841/219148658-21821492-c61a-4883-b126-4786d8f16724.png)
 
-
+    Is it finally scalable? What if there are 50 VLANs?
 
 
 
