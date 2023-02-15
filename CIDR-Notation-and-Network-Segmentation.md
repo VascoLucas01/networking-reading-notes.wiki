@@ -50,3 +50,5 @@ destination address is inside the organization, only the leading x bits of the a
 2 - https://www.comptia.org/blog/security-awareness-training-network-segmentation
 
 3 - https://www.professormesser.com/network-plus/n10-008/n10-008-video/vlans-and-trunking-n10-008/
+
+4 - https://www.sciencedirect.com/topics/computer-science/virtual-local-area-network-tag
