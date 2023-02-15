@@ -51,7 +51,7 @@ First example:
 
 Second example: 
 
-![imagem](https://user-images.githubusercontent.com/110473841/218998112-870ad468-9082-4ecb-9a9a-b019bc8615c0.png)
+![imagem](https://user-images.githubusercontent.com/110473841/219003589-eb3721a6-585a-4ce9-b47f-bccaee7922f5.png)
 
     Indeed, I consider this example a bit more interesting. We already know that the host at 104.18.21.126 is up. However, we have here something different... HTTP-proxy on port 8080. This suggest that the host is running a proxy service over HTTP-proxy protocol. Technically, we don't know what is the specific reason why they are running this service by just viewing this output, but HTTP-proxy server are normally used to enforcing security policies. In fact, there are the well-known proxies - used to protect the clients - and reverse proxies - used to protect the servers so that they only accept client requests.
 
@@ -64,11 +64,6 @@ Third example:
     As we can seen in the figure above, the first step of the scan is a ping scan, that is used to detect if the target host is up by sending an ICMP request. After discovering the host, then it is made a parallel DNS resolution, which resolves the domain name to an IP address. The last step, it was finding how many services are running at the target host.
 
  
-
-**Important note and Conclusion**
-    It is important to run port scans proactively to detect and close all possible vulnerabilities that attackers might exploit.
-
-
 
 
 **REFERENCES**
