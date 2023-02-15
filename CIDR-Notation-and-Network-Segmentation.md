@@ -34,10 +34,12 @@ destination address is inside the organization, only the leading x bits of the a
     We would need 50 separate ethernet cables going between these two switches. Although that functionally could be used, it certainly adds a lot of additional overhead and uses a lot of interfaces on each switch. 
     So, the answer is no, it is not very scale.
 
-    
 
 ![imagem](https://user-images.githubusercontent.com/110473841/219175732-64d58ee2-06ba-466a-96f4-755f62045022.png)
 
+    Instead of extending separate ethernet links for each individual VLAN, we can extend a single connection and communicate all VLANs across that single connection. We refer to this as VLAN trunking. Trunk links are normally used between switches and the frames used in that connections have additional fields to identify the VLAN (12 bits) they belong to.
+
+![imagem](https://user-images.githubusercontent.com/110473841/219216065-fea347f8-da3c-43af-847f-b3c3e91338e4.png)
 
 
 
