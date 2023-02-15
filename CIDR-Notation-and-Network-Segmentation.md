@@ -13,7 +13,31 @@ destination address is inside the organization, only the leading x bits of the a
 
 **What is Network Segmentation?**
 
+    Network segmentation is when different parts of a computer network, or network zones, are separated by devices like bridges, switches and routers. Many network administrators like to use this to allow additional security features or they may need to provide separation just to keep the network organized and without overhead.
+    Before going deeper into this topic I'll start at the beginning.
+    Indeed, a simple way to divide two networks can be done by using two different switches.
+
+
+![imagem](https://user-images.githubusercontent.com/110473841/219146890-96bf9717-1d16-44af-bac1-6c06ef3c230e.png)
+
+    The question is it scalable? What if there are 50 networks?
+    
+    Answer: Of course not.
+
+    Here, it is where 
+
+![imagem](https://user-images.githubusercontent.com/110473841/219148658-21821492-c61a-4883-b126-4786d8f16724.png)
 
 
 
 
+
+
+
+**REFERENCES**
+
+1 - Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION
+
+2 - https://www.comptia.org/blog/security-awareness-training-network-segmentation
+
+3 - https://www.professormesser.com/network-plus/n10-008/n10-008-video/vlans-and-trunking-n10-008/
