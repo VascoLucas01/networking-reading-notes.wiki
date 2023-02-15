@@ -36,6 +36,7 @@ destination address is inside the organization, only the leading x bits of the a
 
     
 
+![imagem](https://user-images.githubusercontent.com/110473841/219175732-64d58ee2-06ba-466a-96f4-755f62045022.png)
 
 
 
