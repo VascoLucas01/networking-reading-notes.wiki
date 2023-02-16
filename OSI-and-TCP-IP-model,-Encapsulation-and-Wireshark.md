@@ -20,7 +20,7 @@ The main reason or goal in defining the OSI model was to create a reference to a
 * Data Link Layer    (transport oriented)
 * Physical Layer
     
-Application Layer : controls the input and output of data and provides the application functions.
+**Application Layer** : controls the input and output of data and provides the application functions.
 
 Presentation Layer: transfer the system-dependent presentation of data into a form independent of the application.
 
