@@ -1,6 +1,6 @@
 Date: 2023/02/13
 
-    Initially, I will talk about the OSI model and its importance in understanding the Internet with a brief description and demonstration of how the encapsulation works based on a documentation that I consider it quite interesting and which I used to study computer networks in my first times.
+Initially, I will talk about the OSI model and its importance in understanding the Internet with a brief description and demonstration of how the encapsulation works based on a documentation that I consider it quite interesting and which I used to study computer networks in my first times.
     Then, I will talk about what Wireshark consists of, what purpose it is used for and some of its limitations by showing an example with OSPF protocol.
     Finally, I decided to show for the most curious people another example of capturing packets with Wireshark but with the well-known "message-digest authentication" to see how Wireshark behaves with encryption.
 
