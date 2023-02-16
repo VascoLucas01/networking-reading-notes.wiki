@@ -9,6 +9,9 @@ Finally, I decided to show for the most curious people another example of captur
 
 **`OSI vs TCP/IP models`** 
 
+> OSI vs TCP/IP models
+
+
 The Open Systems Interconnection model, known as OSI model, proposed by the International Organization for Standardization (ISO), shows that the Internet can be organized in seven layers through which computer systems, such us, personal computers, servers and, so forth, use to communicate. 
 The main reason or goal in defining the OSI model was to create a reference to all systems so that it enables the communication between different systems and different devices.
     The seven layers refered above are:
