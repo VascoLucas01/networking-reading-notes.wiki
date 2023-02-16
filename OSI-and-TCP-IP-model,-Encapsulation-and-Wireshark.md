@@ -34,7 +34,7 @@ Date: 2023/02/13
         3. Internet Layer
         4. Link Layer
 
-    In fact, in several sources they represent the TCP/IP model with another one layer, which is the physical layer that stands at the bottom of the model.
+    In fact, in several sources they represent the TCP/IP model with one more layer, which is the physical layer that stands at the bottom of the model.
     This way, TCP/IP is a communication protocol that allows hosts to connect to the Internet. OSI, on the other hand, is a communication gateway between the network and end-users. The OSI model is usually referred to as the reference model because of its strict protocol and limitations.
 
 
