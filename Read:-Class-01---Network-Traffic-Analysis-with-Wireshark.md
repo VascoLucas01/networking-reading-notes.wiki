@@ -138,7 +138,7 @@ there is Message-Digest Authentication.
 It can be seen some differences such as the values in “Auth Type” and more four fields, “Auth 
 Crypt Key”, “Auth Crypt Data Length”, “Auth Crypt Sequence Number” and “Auth Crypt Data”.
 
-From this last image the limitation mentioned above is visible "4.  It can't help with decrytion with regards to encrypted traffic" since we cannot know the content of the message since it is encrypted.
+From this last image the limitation mentioned above is visible "4.  It can't help with decrytion with regards to encrypted traffic" since we cannot know the content of the message because it is encrypted.
 
 
 
