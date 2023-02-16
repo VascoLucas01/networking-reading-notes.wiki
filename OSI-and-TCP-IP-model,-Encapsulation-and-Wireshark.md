@@ -10,11 +10,11 @@ Initially, I will talk about the OSI model and its importance in understanding t
 The Open Systems Interconnection model, known as OSI model, proposed by the International Organization for Standardization (ISO), shows that the Internet can be organized in seven layers through which computer systems, such us, personal computers, servers and, so forth, use to communicate. 
     The main reason or goal in defining the OSI model was to create a reference to all systems so that it enables the communication between different systems and different devices.
     The seven layers refered above are:
-        1. Application Layer  (application oriented)
-        2. Presentation Layer (application oriented)
-        3. Session Layer      (application oriented)
-        4. Transport Layer    (transport oriented)
-        5. Network Layer      (transport oriented) 
+1. Application Layer  (application oriented)
+2. Presentation Layer (application oriented)
+3. Session Layer      (application oriented)
+4. Transport Layer    (transport oriented)
+5. Network Layer      (transport oriented) 
         6. Data Link Layer    (transport oriented)
         7. Physical Layer
     
