@@ -44,7 +44,7 @@ This way, TCP/IP is a communication protocol that allows hosts to connect to the
 
 
 
-**_Encapsulation_** 
+**`Encapsulation`** 
 
 Indeed, the purpose of encapsulation is to ensure that the data being transmitted is well-structured. Each layer performs encapsulation, adding its own header information to the data being transmitted.
 For example, the application layer message and the transport layer header information together constitute the transport layer segment (if it is using TCP, datagram if it is using UDP). The transport layer then passes the segment to the network layer, which adds its header information, creating a network layer packet and so forth until reaches the physical layer.
@@ -57,7 +57,7 @@ This image shows exactly how this process of encapsulation works.
 Whenever a system device sends a packet it performs the encapsulation process and when it receives a packet it does exactly the reverse process. That is why, in the OSI vs TCP/IP models section says "all seven layers of the OSI model are run through at least twice". 
 
 
-**_Wireshark_**
+**`Wireshark`**
 
 After understanding the network protocols can be greatly deepened by seeing them in action and it is possible by many tools, such as Wireshark.
 
@@ -71,14 +71,14 @@ Wireshark does three important things:
 
 Then, I will show through a sequence of two images of one of my networking projects at my university that runs OSPF protocol how it works:
 
-- Network Topology
+-> Network Topology
 
 ![imagem](https://user-images.githubusercontent.com/110473841/218323442-14a8161e-2631-41b6-a2d1-8dc049ea49a6.png)
 
 It does not matter how complex or not it is the topology. The aim of this is to show how Wireshark works and I am going to capture the traffic on the connection between R4 and R3.
 
 
-- OSPF filtering 
+-> OSPF filtering 
 
 ![imagem](https://user-images.githubusercontent.com/110473841/218323989-0b7b5fef-6927-48c3-93b0-6580afbfbf59.png)
 
@@ -91,7 +91,7 @@ Of course that I just explain one of multiples tools that Wireshark is capable o
 *  It can't help with decrytion with regards to encrypted traffic.
 
 
-**_Message-Digest Authentication With Wireshark_**
+**`Message-Digest Authentication With Wireshark`**
 
 
 As stated above the following information is for curious people. 
@@ -131,7 +131,7 @@ From this last image the limitation mentioned above is visible "4.  It can't hel
 
 
 
-**_REFERENCES_**
+**`REFERENCES`**
 
 
 
