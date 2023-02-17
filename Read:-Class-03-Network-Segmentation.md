@@ -26,6 +26,7 @@ Before going deeper into this topic I'll start at the beginning.
 Indeed, a simple way to divide two networks can be done by using two different switches.
 
 > First example:
+
 ![imagem](https://user-images.githubusercontent.com/110473841/219146890-96bf9717-1d16-44af-bac1-6c06ef3c230e.png)
 
 The question is it scalable? What if there are 50 networks?
@@ -35,15 +36,17 @@ Answer: Of course not.
 In fact, it would make a lot more sense if we could combine these switches together (just one switch), but still maintain the separation between the two networks. This task is accomplish with Virtual Local Area Networks (VLANs). This maintains separation of the broadcast domains.  Let's see the Figure above.
 
 > Second example:
+
 ![imagem](https://user-images.githubusercontent.com/110473841/219158688-8b467cdb-5287-4333-89f4-819d58285286.png)
 
 
-    Is it finally scalable? What if there are 50 VLANs?
+Is it finally scalable? What if there are 50 VLANs?
 
 We would need 50 separate ethernet cables going between these two switches. Although that functionally could be used, it certainly adds a lot of additional overhead and uses a lot of interfaces on each switch. 
 So, the answer is no, it is not very scale.
 
 > Third example:
+
 ![imagem](https://user-images.githubusercontent.com/110473841/219175732-64d58ee2-06ba-466a-96f4-755f62045022.png)
 
 Instead of extending separate ethernet links for each individual VLAN, we can extend a single connection and communicate all VLANs across that single connection. We refer to this as VLAN trunking. Trunk links are normally used between switches and the frames used in that connections have additional fields to identify the VLAN (12 bits) they belong to.
