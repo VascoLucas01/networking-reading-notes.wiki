@@ -1,4 +1,8 @@
+**Introduction**
+***
+
 **What is CIDR notation?**
+***
 
     CIDR, known as Classless Interdomain Routing, generalizes the notion of subnet addressing. As with subnet addressing, the 32-bit IP address is divided into 4 octects + '/' + decimal number between 0 and 32, which represents the number of bits that are represent the network portion, and often referred to as the prefix (network prefix) of the address.
     An organization is typically assigned a block of contiguous addresses, that is, a range of addresses with a common prefix. In this case, the IP addresses of devices within the organization will share the common prefix.  That is, when a router outside the organization forwards a datagram whose
@@ -12,6 +16,7 @@ destination address is inside the organization, only the leading x bits of the a
 
 
 **What is Network Segmentation?**
+***
 
     Network segmentation is when different parts of a computer network, or network zones, are separated by devices like bridges, switches and routers. Many network administrators like to use this to allow additional security features or they may need to provide separation just to keep the network organized and without overhead.
     Before going deeper into this topic I'll start at the beginning.
@@ -44,6 +49,7 @@ destination address is inside the organization, only the leading x bits of the a
 
 
 **REFERENCES**
+***
 
 1 - Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION
 
