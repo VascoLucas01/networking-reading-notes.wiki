@@ -1,6 +1,9 @@
 **Introduction**
 ***
 
+First of all, before understading the concept of segmentation it was consider important to metion what is CIDR notation.
+The explanation of network segmentation was made with the illustration of three image so that it was easier to explain and understand.
+
 **What is CIDR notation?**
 ***
 
@@ -42,12 +45,13 @@ In fact, it would make a lot more sense if we could combine these switches toget
 
 Is it finally scalable? What if there are 50 VLANs?
 
-We would need 50 separate ethernet cables going between these two switches. Although that functionally could be used, it certainly adds a lot of additional overhead and uses a lot of interfaces on each switch. 
-So, the answer is no, it is not very scale.
+Answer: No.
 
 > Third example:
 
 ![imagem](https://user-images.githubusercontent.com/110473841/219175732-64d58ee2-06ba-466a-96f4-755f62045022.png)
+
+Before analysing the figure above imagine that we have two switches with 50 VLANs. We would need 50 separate ethernet cables going between these two switches. Although that functionally could be used, it certainly adds a lot of additional overhead and uses a lot of interfaces on each switch. 
 
 Instead of extending separate ethernet links for each individual VLAN, we can extend a single connection and communicate all VLANs across that single connection. We refer to this as VLAN trunking. Trunk links are normally used between switches and the frames used in that connections have additional fields to identify the VLAN (12 bits) they belong to.
 
