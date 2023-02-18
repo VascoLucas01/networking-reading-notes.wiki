@@ -29,7 +29,7 @@ Indeed, a simple way to divide two networks can be done by using two different s
 
 ![imagem](https://user-images.githubusercontent.com/110473841/219146890-96bf9717-1d16-44af-bac1-6c06ef3c230e.png)
 
-The question is it scalable? What if there are 50 networks?
+The question is: is it scalable? What if there are 50 networks?
     
 Answer: Of course not.
 
