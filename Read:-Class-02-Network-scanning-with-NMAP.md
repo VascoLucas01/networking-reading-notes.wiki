@@ -1,22 +1,24 @@
 **Introduction**
 ***
 
-This topic is largely based on a documentation, like the other topics, that I often used (see REFERENCES, 2) to explain better, which I definitely recommend for consult.  
+This topic is largely based on a documentation, like the other topics, that I often used (see **REFERENCES**, 2) to explain better, which I definitely recommend for consult.  
+
 First of all, it was consider important to explain what is a port scanner, and then what is the Nmap command.
+
 Additionally, I focus a bit on security and ending with three examples.
 
 **What is a port scanner?**
 ***
 
-It is known for the majority of the population that, normally, a server process waits patiently on an open port for a request/contact by a remote client. Some ports are reserved for well-known applications - from 0 to 1023 - (e.g., Web, FTP, DNS,...), other ports are used by convention by popular applications (e.g., the Microsoft 2000 SQL server listens for requests on UDP port 1434). Thus, if we determine that a port is open on a host, we may be able to map that port to a specific application running on the host. This is very useful for system administrators, who are often interested in knowing which network applications are running on the hosts in their networks. But attackers, in order to "case the joint," also want to know which ports are open on target hosts.If a host is found to be running an application with a known security flaw, then that host is ripe for attack. Determining which applications are listening on which ports is a relatively easy task. Indeed there are a number of public domain programs, called port scanners, that do just that. Perhaps the most widely used of these is nmap, freely available at http://nmap.org and included in most Linux distributions. For TCP, nmap sequentially scans ports, looking for ports that are accepting TCP connections. For UDP, nmap again sequentially scans ports, looking for UDP ports that respond to transmitted UDP segments. In both cases, nmap returns a list of open, closed, or unreachable ports. A host running nmap can attempt to scan any target host anywhere in the Internet.
+It is known for the majority of the population that, normally, a server process waits patiently on an open port for a request/contact by a remote client. Some ports are reserved for well-known applications - from 0 to 1023 - (e.g., Web, FTP, DNS,...), other ports are used by convention by popular applications (e.g., the Microsoft 2000 SQL server listens for requests on UDP port 1434). Thus, if we determine that a port is open on a host, we may be able to map that port to a specific application running on the host. This is very useful for system administrators, who are often interested in knowing which network applications are running on the hosts in their networks. But attackers, in order to "case the joint," also want to know which ports are open on target hosts. If a host is found to be running an application with a known security flaw, then that host is ripe for attack. Determining which applications are listening on which ports is a relatively easy task. Indeed there are a number of public domain programs, called port scanners, that do just that. Perhaps the most widely used of these is Nmap, freely available at http://nmap.org and included in most Linux distributions. For TCP, Nmap sequentially scans ports, looking for ports that are accepting TCP connections. For UDP, nmap again sequentially scans ports, looking for UDP ports that respond to transmitted UDP segments. In both cases, Nmap returns a list of open, closed, or unreachable ports. A host running nmap can attempt to scan any target host anywhere in the Internet.
 
 
-**What is NMAP?**
+**What is Nmap?**
 ***
 
 
-NMAP is a free and open-source network exploration and security auditing powerful tool that can "case the joint" not only for open TCP ports, but also for open UDP ports, for firewalls and their configurations, and even for the versions of applications and operating systems. At the end of this topic I'll give some examples of how to use the nmap command.
-From the command "man nmap" command at Linux distributions (specifically Kali Linux):
+Nmap is a free and open-source network exploration and security auditing powerful tool that can "case the joint" not only for open TCP ports, but also for open UDP ports, for firewalls and their configurations, and even for the versions of applications and operating systems. At the end of this topic I'll give some examples of how to use the Nmap command.
+From the command "man nmap" at Linux distributions (specifically Kali Linux):
 
 The output from Nmap is a list of scanned targets, with supplemental information on each depending on the options used. Key among that information is the “interesting ports table”.  That table lists the port number and protocol, service name, and state. The state is either open, filtered, closed, or unfiltered.  Open means that an application on the target machine is listening for connections/packets on that port.  Filtered means that a firewall, filter, or other network obstacle is blocking the port so that Nmap cannot tell whether it is open or closed.  Closed ports have no application listening on them, though they could open up at any time. Ports are classified as unfiltered when they are responsive to Nmap's probes, but Nmap cannot determine whether they are open or closed.
 
@@ -30,13 +32,13 @@ Apart from all of the information mention above there are a several port scannin
 * TCP Window Scan
 * -scanflags
 
-For more detail information we can use the REFERENCES below (see 3 and 4). 
+For more detail information we can use the **REFERENCE** below (see 3 and 4). 
 
 
 **FOCUS ON SECURITY**
 ***
 
-This section, "FOCUS ON SECURITY", was created due to a brief text/example (next paragraph) that I read in "Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION" (see REFERENCES, 2) and I found it quite interesting and opportune to mention. It talks about port scans and some ways to how to prevent malicious attacks with firewalls, Intrusion Detections Systems (IDSs) and even Intrusion Preventing Systems (IPSs). 
+This section, "FOCUS ON SECURITY", was created due to a brief text/example (next paragraph) that I read in "Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION" (see **REFERENCES**, 2) and I found it quite interesting and opportune to mention. It talks about port scans and some ways to how to prevent malicious attacks with firewalls, Intrusion Detections Systems (IDSs) and even Intrusion Preventing Systems (IPSs). 
 
 Suppose you are assigned the task of administering a home, departmental, university, or corporate network. Attackers, knowing the IP address range of your network, can easily send IP datagrams to addresses in your range. These datagrams can do all kinds of devious things, including mapping your network with ping sweeps and port scans, crashing vulnerable hosts with malformed packets, scanning for open TCP/UDP ports on servers in your network, and infecting hosts by including malware in the packets. As the network administrator, what are you going to do about all those bad guys out there, each capable of sending malicious packets into your network? Two popular defense mechanisms to malicious packet attacks are firewalls and intrusion detection systems (IDSs). 
 
@@ -57,7 +59,7 @@ From this text and what we are talking about, we can reflect and understand that
 
 ![imagem](https://user-images.githubusercontent.com/110473841/218993877-78fbd30e-78e0-4bcc-bef2-654a0542d86a.png)
 
-The output of a nmap scan shows that the host at 142.250.200.110 is up. It is interesting that it also says that 998 TCP ports were scan and if we scroll up there's something that tell us what is the reason of a filtered port, which is "Filtered means that a firewall, filter, or other network obstacle is blocking the port so that Nmap cannot tell whether it is open or closed.".
+The output of a Nmap scan shows that the host at 142.250.200.110 is up. It is interesting that it also says that 998 TCP ports were scan and if we scroll up there's something that tell us what is the reason of a filtered port, which is "Filtered means that a firewall, filter, or other network obstacle is blocking the port so that Nmap cannot tell whether it is open or closed.".
 Futhermore, there are two ports that respond, which are port 80 (HTTP) and port 443 (HTTPS) because the host is running web servers.
 
 > Second example: 
@@ -68,11 +70,11 @@ Indeed, I consider this example a bit more interesting. We already know that the
 
 > Third example:
 
-It is even possible to get a more detailed information of how the process of scanning a port at a specific host works by using the switch -v. See the figure below:
+It is even possible to get a different view of how the process of scanning a port at a specific host works by using the switch -v. See the figure below:
 
 ![imagem](https://user-images.githubusercontent.com/110473841/219001458-3fed3e78-cff4-4522-8d15-c90bed675223.png)
 
-    As we can seen in the figure above, the first step of the scan is a ping scan, that is used to detect if the target host is up by sending an ICMP request. After discovering the host, then it is made a parallel DNS resolution, which resolves the domain name to an IP address. The last step, it was finding how many services are running at the target host.
+As we can seen in the figure above, the first step of the scan is a ping scan, that is used to detect if the target host is up by sending an ICMP request. After discovering the host, then it is made a parallel DNS resolution, which resolves the domain name to an IP address. The last step, it was finding how many services are running at the target host.
 
  
 
