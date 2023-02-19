@@ -1,5 +1,5 @@
-**Introduction**
-***
+# **Introduction**
+
 
 In this **Read** it will me discussed four points:
 * Network Topologies
@@ -7,8 +7,8 @@ In this **Read** it will me discussed four points:
 * Dynamic Routing
 * Network Switching Overview
 
-**Network Topology**
-***
+# **Network Topology**
+
 A network topology is the physical and logical arrangement of nodes (host or router) and connections in a network.
 
 Aboout Network Topology it will be discussed 7 topologies:
@@ -75,8 +75,8 @@ In this topology, it is possible to communicate in a number of different ways.
 If you're using an access point, you're probably communicatiing over an infrastructure connection. This means that all of the devices on your network are communicating through an access point. 
 If you just have two devices and there's no access point, you can connect directly from one device to another device using ad hoc networking - each device can function as both a client and a server, and can forward data to other devices within the network.
 
-**Routing Technologies and Dynamic Routing**
-***
+# **Routing Technologies and Dynamic Routing**
+
 
 When we send traffic across the internet, the packet passes through a lot of routers in which each router analyse to know where it should be sent.
 
@@ -110,8 +110,8 @@ Fortunately, there is a tiebreaker. This tiebreaker is an administrative distanc
 So, if a route is received by eBGP and OSPF, the route that will be installed in the routing is from eBGP, because 20<110.
   
 
-**Network Switching Overview**
-***
+# **Network Switching Overview**
+
 
 Switches are layer 2 (OSI) devices that forward traffic based on layer 2 (MAC) address of the hosts. They need to keep an internal table of the hosts' location that they learned. The switch builds this list by looking at inbound traffic and examining the source MAC address and trying that source MAC address to a specific physical interface.
 
@@ -128,12 +128,12 @@ The figure below shows the switching process of the switch.
 
 The FDB refered in the figure above stands for Fowarding Database, which is a table maintained by a switch that maps the MAC addresses and related port of network devices. The FDB is used by the switch to determine where to foward incoming frames, based on the destination MAC address.
 
-**What is the ARP protocol?**
-***
+# **What is the ARP protocol?**
+
 On an IPv4 network, devices are able to obtain the MAC address of a remote device using the ARP protocol. ARP stands for address resolution protocol. ARQ will query the network for a specific IP address, and that IP address will respond back with its MAC address. Your local computer keeps a cache of all the MAC addresses that it currently knows. If you wanted to look at the ARP address table on your local machine, ou can use the command arp -a.
 
-**REFERENCES**
-***
+# **REFERENCES**
+
 
 1 - https://www.techtarget.com/searchnetworking/definition/network-topology
 
