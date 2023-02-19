@@ -1,5 +1,5 @@
-**Introduction**
-***
+# **Introduction**
+
 
 Initially, I will talk about the OSI model and its importance in understanding the Internet with a brief description and demonstration of how the encapsulation works based on a documentation that I consider it quite interesting and which I used to study computer networks in my first times.
 
@@ -8,8 +8,8 @@ Then, I will talk about what Wireshark consists of, what purpose it is used for 
 Finally, I decided to show for the most curious people another example of capturing packets with Wireshark but with the well-known "message-digest authentication" to see how Wireshark behaves with encryption.
 
 
-**OSI vs TCP/IP models**
-***
+# **OSI vs TCP/IP models**
+
 
 The Open Systems Interconnection model, known as OSI model, proposed by the International Organization for Standardization (ISO), shows that the Internet can be organized in seven layers through which computer systems, such us, personal computers, servers and, so forth, use to communicate. 
 The main reason or goal in defining the OSI model was to create a reference to all systems so that it enables the communication between different systems and different devices.
@@ -52,8 +52,8 @@ This way, TCP/IP is a communication protocol that allows hosts to connect to the
 
 
 
-**Encapsulation** 
-***
+# **Encapsulation** 
+
 
 Indeed, the purpose of encapsulation is to ensure that the data being transmitted is well-structured. Each layer performs encapsulation, adding its own header information to the data being transmitted.
 For example, the application layer message and the transport layer header information together constitute the transport layer segment (if it is using TCP, datagram if it is using UDP). The transport layer then passes the segment to the network layer, which adds its header information, creating a network layer packet and so forth until reaches the physical layer.
@@ -66,8 +66,8 @@ This image shows exactly how this process of encapsulation works.
 Whenever a system device sends a packet it performs the encapsulation process and when it receives a packet it does exactly the reverse process. That is why, in the OSI vs TCP/IP models section says "all seven layers of the OSI model are run through at least twice". 
 
 
-**Wireshark**
-***
+# **Wireshark**
+
 
 After understanding the network protocols can be greatly deepened by seeing them in action and it is possible by many tools, such as Wireshark.
 
@@ -101,8 +101,8 @@ Of course that I just explain one of multiples tools that Wireshark is capable o
 *  It can't help with decrytion with regards to encrypted traffic.
 
 
-**Message-Digest Authentication With Wireshark**
-***
+# **Message-Digest Authentication With Wireshark**
+
 
 
 As stated above the following information is for curious people. 
@@ -142,8 +142,8 @@ From this last image the limitation mentioned above is visible "4.  It can't hel
 
 
 
-**REFERENCES**
-***
+# **REFERENCES**
+
 
 
 
