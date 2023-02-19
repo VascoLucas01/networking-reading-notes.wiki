@@ -1,11 +1,11 @@
-**Introduction**
-***
+# **Introduction**
+
 
 First of all, before understading the concept of segmentation it was consider important to metion what is CIDR notation.
 The explanation of network segmentation was made with the illustration of three image so that it was easier to explain and understand.
 
-**What is CIDR notation?**
-***
+# **What is CIDR notation?**
+
 
 CIDR, known as Classless Interdomain Routing, generalizes the notion of subnet addressing. As with subnet addressing, the 32-bit IP address is divided into 4 octects + '/' + decimal number between 0 and 32, which represents the number of bits that represent the network portion, and often referred to as the prefix (network prefix) of the address.
 
@@ -21,8 +21,8 @@ The example below shows a command that disable the default feature of Cisco IOS 
 ![imagem](https://user-images.githubusercontent.com/110473841/219132632-768f62da-cc4a-475e-8f58-d3c16cd0247d.png)
 
 
-**What is Network Segmentation?**
-***
+# **What is Network Segmentation?**
+
 
 Network segmentation is when different parts of a computer network, or network zones, are separated by devices like bridges, switches and routers. Many network administrators like to use this to allow additional security features or they may need to provide separation just to keep the network organized and without overhead.
 Before going deeper into this topic I'll start at the beginning.
@@ -59,8 +59,8 @@ Instead of extending separate ethernet links for each individual VLAN, we can ex
 
 
 
-**REFERENCES**
-***
+# **REFERENCES**
+
 
 1 - Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION
 
