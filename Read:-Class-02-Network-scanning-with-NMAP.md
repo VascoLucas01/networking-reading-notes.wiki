@@ -35,10 +35,10 @@ Apart from all of the information mention above there are a several port scannin
 For more detail information we can use the **REFERENCE** below (see 3 and 4). 
 
 
-
+**Most Common Ports**
 ***
 
-![imagem](https://user-images.githubusercontent.com/110473841/219965925-70d9fe21-f9e6-4494-a8d0-b320929ba385.png)
+
 
 
 
