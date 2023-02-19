@@ -1,5 +1,5 @@
-**Introduction**
-***
+# **Introduction**
+
 
 This topic is largely based on a documentation, like the other topics, that I often used (see **REFERENCES**, 2) to explain better, which I definitely recommend for consult.  
 
@@ -7,14 +7,14 @@ First of all, it was consider important to explain what is a port scanner, and t
 
 Additionally, I focus a bit on security and ending with three examples.
 
-**What is a port scanner?**
-***
+# **What is a port scanner?**
+
 
 It is known for the majority of the population that, normally, a server process waits patiently on an open port for a request/contact by a remote client. Some ports are reserved for well-known applications - from 0 to 1023 - (e.g., Web, FTP, DNS,...), other ports are used by convention by popular applications (e.g., the Microsoft 2000 SQL server listens for requests on UDP port 1434). Thus, if we determine that a port is open on a host, we may be able to map that port to a specific application running on the host. This is very useful for system administrators, who are often interested in knowing which network applications are running on the hosts in their networks. But attackers, in order to "case the joint," also want to know which ports are open on target hosts. If a host is found to be running an application with a known security flaw, then that host is ripe for attack. Determining which applications are listening on which ports is a relatively easy task. Indeed there are a number of public domain programs, called port scanners, that do just that. Perhaps the most widely used of these is Nmap, freely available at http://nmap.org and included in most Linux distributions. For TCP, Nmap sequentially scans ports, looking for ports that are accepting TCP connections. For UDP, nmap again sequentially scans ports, looking for UDP ports that respond to transmitted UDP segments. In both cases, Nmap returns a list of open, closed, or unreachable ports. A host running nmap can attempt to scan any target host anywhere in the Internet.
 
 
-**What is Nmap?**
-***
+# **What is Nmap?**
+
 
 
 Nmap is a free and open-source network exploration and security auditing powerful tool that can "case the joint" not only for open TCP ports, but also for open UDP ports, for firewalls and their configurations, and even for the versions of applications and operating systems. At the end of this topic I'll give some examples of how to use the Nmap command.
@@ -35,15 +35,16 @@ Apart from all of the information mention above there are a several port scannin
 For more detail information we can use the **REFERENCE** below (see 3 and 4). 
 
 
-**Most Common Ports**
-***
+# **Most Common Ports**
+
+
+![imagem](https://user-images.githubusercontent.com/110473841/219965997-0d5d58c4-1829-48b2-a619-c8a3f753523e.png)
 
 
 
 
+# **FOCUS ON SECURITY**
 
-**FOCUS ON SECURITY**
-***
 
 This section, "FOCUS ON SECURITY", was created due to a brief text/example (next paragraph) that I read in "Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION" (see **REFERENCES**, 2) and I found it quite interesting and opportune to mention. It talks about port scans and some ways to how to prevent malicious attacks with firewalls, Intrusion Detections Systems (IDSs) and even Intrusion Preventing Systems (IPSs). 
 
@@ -59,8 +60,8 @@ Can firewalls and IDSs fully shield your network from all attacks? The answer is
 From this text and what we are talking about, we can reflect and understand that we should run port scans proactively to detect and close all possible vulnerabilities that attackers might exploit. 
 
 
-**Examples of usage of nmap command**
-***
+# **Examples of usage of nmap command**
+
 
 > First example:
 
@@ -85,8 +86,8 @@ As we can seen in the figure above, the first step of the scan is a ping scan, t
 
 
 
-**REFERENCES**
-***
+# **REFERENCES**
+
 
 1 - https://nmap.org/book/man.html
 
@@ -97,7 +98,8 @@ As we can seen in the figure above, the first step of the scan is a ping scan, t
 4 - https://www.eccouncil.org/cybersecurity-exchange/penetration-testing/preventing-malicious-hacks-with-port-scanning-techniques/
 
 
-# **THINGS THAT I WANT TO KNOW MORE ABOUT**
+**THINGS THAT I WANT TO KNOW MORE ABOUT**
+***
 
 What about scanning large network without being detected?
 
