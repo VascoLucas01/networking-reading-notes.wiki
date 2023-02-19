@@ -83,6 +83,7 @@ When we send traffic across the internet, the packet passes through a lot of rou
 First of all, it is important to distinguish two important concepts that generally are misunderstanding.
 
 > **Routing** vs **Forwarding**
+
 The forwarding process refers to the process of select an exit port based on the destination IP address and on the routing table. 
 The routing process refers to a process of the routing table's creation. Function to find the path in the network.
 
