@@ -132,6 +132,13 @@ The FDB refered in the figure above stands for Fowarding Database, which is a ta
 
 On an IPv4 network, devices are able to obtain the MAC address of a remote device using the ARP protocol. ARP stands for address resolution protocol. ARQ will query the network for a specific IP address, and that IP address will respond back with its MAC address. Your local computer keeps a cache of all the MAC addresses that it currently knows. If you wanted to look at the ARP address table on your local machine, ou can use the command arp -a.
 
+Follow the next example: 
+
+In the figure above a Kali Linux host is trying to establish a connection with Windows 10 host through FTP.
+
+![imagem](https://user-images.githubusercontent.com/110473841/219967413-24fba93b-aff7-46ee-a121-ef7413e91310.png)
+
+
 # **REFERENCES**
 
 
