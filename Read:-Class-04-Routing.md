@@ -2,10 +2,10 @@
 ***
 
 In this **Read** it will me discussed four points:
-* **Network Topologies**
-* **Routing Technologie**s
-* **Dynamic Routing**
-* **Network Switching Overview**
+* Network Topologies
+* Routing Technologies
+* Dynamic Routing
+* Network Switching Overview
 
 **Network Topology**
 ***
@@ -75,6 +75,46 @@ In this topology, it is possible to communicate in a number of different ways.
 If you're using an access point, you're probably communicatiing over an infrastructure connection. This means that all of the devices on your network are communicating through an access point. 
 If you just have two devices and there's no access point, you can connect directly from one device to another device using ad hoc networking - each device can function as both a client and a server, and can forward data to other devices within the network.
 
+**Routing Technologies and Dynamic Routing**
+***
+
+When we send traffic across the internet, the packet passes through a lot of routers in which each router analyse to know where it should be sent.
+
+First of all, it is important to distinguish two important concepts that generally are misunderstanding.
+
+> **Routing **vs **Forwarding**
+The forwarding process refers to the process of select an exit port based on the destination IP address and on the routing table. 
+The routing process refers to a process of the routing table's creation. Function to find the path in the network.
+
+Indeed, typically a machine or a router does not have information about all the possible destinations. Hosts normally have configured a default gateway where they rely on routers to their routing. Futhermore, the routers know several paths and can also have a route by default (0.0.0.0/0). 
+
+However, the router needs to be configured and there are two options:
+* Manually configuration
+* Dynamic configuration 
+
+
+The manually configuration can be accomplished by static routes.
+
+The dynamic configuration can be accomplished by RIP (Routing Information Protocol), OSPF (Open Shortest Protocol First) or EIGRP (Enhanced Interior Gateway Routing Protocol). Additionally, there are routers on your network that are using dynamic routing protocols to be able to build its routing table. This is not unusual when you might have an internet router where you might be using OSPF on the inside of your network, and BGP on the outside of your network. See the example below.
+
+![imagem](https://user-images.githubusercontent.com/110473841/219955804-bdc318d3-b703-46ba-86ec-f7866e12379a.png)
+
+The figure above shows a topology of different ASes connected. Inside of each AS, each router runs OSPF as IGP (Interior Gateway Protocol) inside the AS and BGP as EGP (EXterior Gateway Protocol), except the RIPv2 domain next to the AS 40 that runs RIPv2 as IGP and BGP as EGP.
+Following the figure above, let's focus on the backbone area (area 0) of AS 40. Since we are using two different routing protocols, we are going to have completely different types of metrics that help to determine where the next hop might go. And we can't compare the metrics across these different routing protocols, because they use completely algorithms to be able to make these determinations.
+
+Fortunately, there is a tiebreaker. This tiebreaker is an administrative distance. This is used by the router to determine what routing protocol has priority over another.
+
+![imagem](https://user-images.githubusercontent.com/110473841/219957286-a4960a91-bd0b-445c-a086-fc3e9b91b6b0.png)
+
+So, if a route is received by eBGP and OSPF, the route that will be installed in the routing is from eBGP, because 20<110.
+  
+
+**Network Switching Overview**
+***
+
+Switches are layer 2 (OSI) devices that forward traffic based on layer 2 (MAC) address of the hosts. They need to keep an internal table of the hosts' location that they learned. The switch builds this list by looking at inbound traffic and examining the source MAC address and trying that source MAC address to a specific physical interface.
+
+![imagem](https://user-images.githubusercontent.com/110473841/219958779-ccde5312-0d39-416c-aed5-f27581fece23.png)
 
 **REFERENCES**
 ***
@@ -90,6 +130,9 @@ If you just have two devices and there's no access point, you can connect direct
 5 - https://www.sunbirddcim.com/glossary/mesh-topology
 
 6 - https://subscription.packtpub.com/book/networking-and-servers/9781789340501/6/ch06lvl1sec56/types-of-wireless-lan-topologies
+
+7 - https://www.professormesser.com/network-plus/n10-008/n10-008-video/routing-technologies-n10-008/
+
 
 
 
