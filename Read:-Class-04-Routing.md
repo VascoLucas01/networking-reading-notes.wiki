@@ -138,6 +138,16 @@ In the figure above a Kali Linux host is trying to establish a connection with W
 
 ![imagem](https://user-images.githubusercontent.com/110473841/219967413-24fba93b-aff7-46ee-a121-ef7413e91310.png)
 
+Let's see the content of the Address Protocol Resolution Request:
+
+![imagem](https://user-images.githubusercontent.com/110473841/219967630-8f1d633e-3753-4dc6-b8e3-1c506fe80564.png)
+ 
+Let's see the content of the Address Protocol Resolution Reply:
+
+![imagem](https://user-images.githubusercontent.com/110473841/219967706-8d9108ea-e005-4651-9071-7baedb5f55e4.png)
+
+After analysing it is important to notice the MAC address of the target host in the ARP request. Since it is not known, it is sent that special MAC address.
+
 
 # **REFERENCES**
 
