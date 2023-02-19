@@ -127,6 +127,10 @@ The figure below shows the switching process of the switch.
 
 The FDB refered in the figure above stands for Fowarding Database, which is a table maintained by a switch that maps the MAC addresses and related port of network devices. The FDB is used by the switch to determine where to foward incoming frames, based on the destination MAC address.
 
+**What is the ARP protocol?**
+***
+On an IPv4 network, devices are able to obtain the MAC address of a remote device using the ARP protocol. ARP stands for address resolution protocol. ARQ will query the network for a specific IP address, and that IP address will respond back with its MAC address. Your local computer keeps a cache of all the MAC addresses that it currently knows. If you wanted to look at the ARP address table on your local machine, ou can use the command arp -a.
+
 **REFERENCES**
 ***
 
