@@ -82,7 +82,7 @@ When we send traffic across the internet, the packet passes through a lot of rou
 
 First of all, it is important to distinguish two important concepts that generally are misunderstanding.
 
-> **Routing **vs **Forwarding**
+> **Routing ** vs **Forwarding**
 The forwarding process refers to the process of select an exit port based on the destination IP address and on the routing table. 
 The routing process refers to a process of the routing table's creation. Function to find the path in the network.
 
@@ -116,6 +116,17 @@ Switches are layer 2 (OSI) devices that forward traffic based on layer 2 (MAC) a
 
 ![imagem](https://user-images.githubusercontent.com/110473841/219958779-ccde5312-0d39-416c-aed5-f27581fece23.png)
 
+The figure above shows that the switch's architecture is made up of different levels that allow switching frames between interfaces. 
+The MAC's entity have a role of receiving and sending packets through the interfaces. 
+The Relay's entity allows to perform the switching functions of the frames between the interfaces.  
+The high level's entity is responsable for the management of the switches and the topology's calculation.
+
+The figure below shows the switching process of the switch.
+
+![imagem](https://user-images.githubusercontent.com/110473841/219960366-d50fe723-665f-4c81-8972-498b739be9a1.png)
+
+The FDB refered in the figure above stands for Fowarding Database, which is a table maintained by a switch that maps the MAC addresses and related port of network devices. The FDB is used by the switch to determine where to foward incoming frames, based on the destination MAC address.
+
 **REFERENCES**
 ***
 
@@ -132,6 +143,9 @@ Switches are layer 2 (OSI) devices that forward traffic based on layer 2 (MAC) a
 6 - https://subscription.packtpub.com/book/networking-and-servers/9781789340501/6/ch06lvl1sec56/types-of-wireless-lan-topologies
 
 7 - https://www.professormesser.com/network-plus/n10-008/n10-008-video/routing-technologies-n10-008/
+
+8 - https://www.examguides.com/CCNP-Route/ccnp-routing-13.htm
+
 
 
 
