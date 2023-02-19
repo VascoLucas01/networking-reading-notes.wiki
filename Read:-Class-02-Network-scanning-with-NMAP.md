@@ -81,6 +81,7 @@ As we can seen in the figure above, the first step of the scan is a ping scan, t
 ***
 
 What about scanning large network without being detected?
+
 Is it possible to perform a 100% intensive and 0% aggressive scan?
 
 
