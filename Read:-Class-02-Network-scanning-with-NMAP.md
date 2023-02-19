@@ -77,10 +77,11 @@ It is even possible to get a different view of how the process of scanning a por
 As we can seen in the figure above, the first step of the scan is a ping scan, that is used to detect if the target host is up by sending an ICMP request. After discovering the host, then it is made a parallel DNS resolution, which resolves the domain name to an IP address. The last step, it was finding how many services are running at the target host.
 
 
-# **Things That I Want To Know More About**
+# **THINGS THAT I WANT TO KNOW MORE ABOUT**
 ***
 
 What about scanning large network without being detected?
+Is it possible to perform a 100% intensive and 0% aggressive scan?
 
 
 **REFERENCES**
