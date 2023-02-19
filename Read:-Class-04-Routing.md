@@ -151,6 +151,8 @@ On an IPv4 network, devices are able to obtain the MAC address of a remote devic
 
 8 - https://www.examguides.com/CCNP-Route/ccnp-routing-13.htm
 
+9 - https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-switching-overview-n10-008/
+
 
 
 
