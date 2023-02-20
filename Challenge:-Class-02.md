@@ -18,11 +18,13 @@ filename="logMessages.BACKUP"
 echo -e "\n$(date +'[%Y-%m-%d T %H:%M:%S]') Script is starting...\n" 
 
 
+
 #make a backup of the log messages to the filename
 
 echo -e "\n\n$(journalctl --no-pager )" > $filename
 
 echo -e "\n\n$(date +'[%Y-%m-%d T %H:%M:%S]')" >> $filename 
+
 
 #print the message that tells the success of the backup
 
