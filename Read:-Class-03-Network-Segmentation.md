@@ -38,16 +38,8 @@ Answer: Of course not.
 
 In fact, it would make a lot more sense if we could combine these switches together (just one switch), but still maintain the separation between the two networks. This task is accomplish with Virtual Local Area Networks (VLANs). This maintains separation of the broadcast domains.  Let's see the Figure above.
 
+
 > Second example:
-
-![imagem](https://user-images.githubusercontent.com/110473841/219158688-8b467cdb-5287-4333-89f4-819d58285286.png)
-
-
-Is it finally scalable? What if there are 50 VLANs?
-
-Answer: No.
-
-> Third example:
 
 ![imagem](https://user-images.githubusercontent.com/110473841/219175732-64d58ee2-06ba-466a-96f4-755f62045022.png)
 
@@ -57,7 +49,17 @@ Instead of extending separate ethernet links for each individual VLAN, we can ex
 
 ![imagem](https://user-images.githubusercontent.com/110473841/219216065-fea347f8-da3c-43af-847f-b3c3e91338e4.png)
 
+# **Subnetting**
 
+Subnetting allows network administrators to reduce network-wide threats by quarantining compromised sections of the network and by making it more difficult for trespassers to move around an organization's network.
+
+But, how can this subnetting be achieved? Imagine, that 192.168.0.0/24 refers to a block of addresses assigned to a specific company and you, as network administrator, was asked to divided that block in 4 subnets. 
+
+Let's see how could this process be done:
+
+![imagem](https://user-images.githubusercontent.com/110473841/220340409-b782774e-0103-442f-8a99-d4b3d5175c55.png)
+
+This is all based on power of 2. To have 4 subnets it is necessary to divide the 192.168.0.0/24 by 4. 
 
 # **REFERENCES**
 
