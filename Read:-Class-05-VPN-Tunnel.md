@@ -1,6 +1,6 @@
 # **Introduction**
 
-# ** Network-Layer Security: IPsec and Virtual Private Networks**
+# **Network-Layer Security: IPsec and Virtual Private Networks**
 
 The IP security protocol, more commonly known as IPsec, provides security at the network layer. IPsec secures IP datagrams between any two network-layer entities, including hosts and routers. As it will soon describe, many institutions (corporations, government branches, non-profit organizations, and so
 on) use IPsec to create virtual private networks (VPNs) that run over the public Internet.
