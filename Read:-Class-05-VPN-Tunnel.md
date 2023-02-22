@@ -26,15 +26,33 @@ within the branch office want to communicate, they use good-old vanilla IPv4 (th
 ![imagem](https://user-images.githubusercontent.com/110473841/220441637-8901c7d2-1abf-47c7-a7b4-18802b2d1233.png)
 
 
-communicate over a path that traverses the public Internet, the traffic is encrypted before it enters the
-Internet.
-To get a feel for how a VPN works, let’s walk through a simple example in the context of Figure 8.27.
-When a host in headquarters sends an IP datagram to a salesperson in a hotel, the gateway router in
-headquarters converts the vanilla IPv4 datagram into an IPsec datagram and then forwards this IPsec
-datagram into the Internet. This IPsec datagram actually has a traditional IPv4 header, so that the
-routers in the public Internet process the datagram as if it were an ordinary IPv4 datagram—to them, the
-datagram is a perfectly ordinary datagram. But, as shown Figure 8.27, the payload of the IPsec
-datagram includes an IPsec header, which is used for IPsec processing; furthermore, the payload of the
+communicate over a path that traverses the public Internet, the traffic is encrypted before it enters the Internet. To get a feel for how a VPN works, let’s walk through a simple example in the context of the figure above. When a host in headquarters sends an IP datagram to a salesperson in a hotel, the gateway router in headquarters converts the vanilla IPv4 datagram into an IPsec datagram and then forwards this IPsec datagram into the Internet. This IPsec datagram actually has a traditional IPv4 header, so that the routers in the public Internet process the datagram as if it were an ordinary IPv4 datagram—to them, the datagram is a perfectly ordinary datagram. But, as shown the Figure above, the payload of the IPsec datagram includes an IPsec header, which is used for IPsec processing; furthermore, the payload of the IPsec datagram is encrypted. When the IPsec datagram arrives at the salesperson’s laptop, the OS in the laptop decrypts the payload (and provides other security services, such as verifying data integrity) and passes the unencrypted payload to the upper-layer protocol (for example, to TCP or UDP).
+
+I have just give a high-level overview of how an institution can employ IPsec to create a VPN.
+
+**From the next section I will base myself on the explanation and images I heard from Professor Messer in order to make a summary and focus on the points that I consider most important.**
+
+# **VPNs**
+
+Normally, you would be connecting to a VPN concentrator. This might be something integrated into a firewall, or might be a standalone device specifically designed for VPNs.
+
+There are many ways to implement a VPN. You could use specialized hardware, or you could have a software-based VPN that's using an existing server. This is usually integrated with software that's running in the client device.
+
+# **Client-site-VPN**
+
+![imagem](https://user-images.githubusercontent.com/110473841/220609062-3b6f2625-df05-4e8a-a583-690d48cfa9c1.png)
+
+If a host want to be able to sent and receive data to some of these devices on the corporate network, but he wants to be sure that all of this communication is encrypted.
+
+The host would use software on his laptop to be able to create this VPN tunnel. This software is commonly configured as on demand, so he would turn it on or off as needed, or may be configured always on. When he stats this software it will encrypt all of the data that he needs to send between your in station and the vPN concentrator. The VPN concentrator receives the encrypted data, decrypts the information, and sends it into the corporate network. The process is reversed on the way back, and the laptop is responsable for decrypting the data when it's received on the other side.
+
+# **Site-to-site VPN**
+
+A site-to-site Virtual Private Network (VPN) refers to a connection set up between multiple networks. This could be a corporate network where multiple offices work in conjunction with each other or a branch office network with a central office and multiple branch locations.
+
+
+
+![imagem](https://user-images.githubusercontent.com/110473841/220609935-76cf7018-abc4-4b4d-861f-2a4635771c15.png)
 
 
 
@@ -45,32 +63,7 @@ datagram includes an IPsec header, which is used for IPsec processing; furthermo
 
 
 
+# **Client-site-VPN**
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-VPN stands for "Virtual Private Network" and describes the opportunity to establish a protected network connection when using public networks. VPNs encrypt your internet traffic and disguise your online identity. This makes it more difficult for third parties to track your activities online and steal data. The encryption takes place in real time.
