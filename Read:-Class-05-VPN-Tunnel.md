@@ -50,9 +50,69 @@ The host would use software on his laptop to be able to create this VPN tunnel. 
 
 A site-to-site Virtual Private Network (VPN) refers to a connection set up between multiple networks. This could be a corporate network where multiple offices work in conjunction with each other or a branch office network with a central office and multiple branch locations.
 
+Site-to-site VPNs are useful for companies that prioritize private, protected traffic and are particularly helpful for organizations with more than one office spread out over large geographical locations. These businesses often have to access resources housed on a primary network, which could include servers that facilitate email or store data. In some instances, a server may be the operational hub of an application essential to the company’s business. A site-to-site VPN can, in that case, give all sites full access to the application—as if it were housed within their physical facility.
 
+
+The modern iteration of a VPN gained popularity because of people wanting to mask their IP addresses and surf the internet more safely. A hidden IP address gives you the freedom to download torrents without revealing who you are. You can also gain access to geo-blocked content, regardless of your location. In addition, on a public network, you have to deal with a constant barrage of cyberattacks, but with a VPN, you can enjoy a more secure, encrypted connection. These attributes made private VPNs a top choice among individual users.
+
+However, VPNs designed for one—or a few—users at a time do not have the capabilities to serve the needs of a large organization. In many cases, big companies must send many terabytes of data between locations, quickly and safely, and the kind of VPN sufficient for a normal torrent user or web surfer would not be able to handle the workload.
+
+Let's see the figure below:
 
 ![imagem](https://user-images.githubusercontent.com/110473841/220609935-76cf7018-abc4-4b4d-861f-2a4635771c15.png)
+
+Imagine that we have a corporate network and a remote site and we would like all communication between those sites to be encrypted over a VPN. This is a configuration that should will be set to always be on, because there would never be a time when you would not to secure the data between those locations. 
+
+Often the firewall here us used as the VPN concentrator, we saw in the Client-site-VPN, so you would create an encrypted tunnel between those two firewalls and each firewall as the VPN concentrator would be responsable for decrypting that data and sending it into the local network.
+
+# **Clientless VPNs**
+
+The lateste browsers in our devices are able to use hypertext markup language version 5, or HTML5. HTML5 includes a number of enhanced capabilities, including API support and a web cryptography API. This means your browser has the ability to perform cryptographic functions within the browser itself and can effectively act as a VPN endpoint. This means you would not have to install any additional software or have any support for VPNs built into your operating system. Instead, you would have a clientless VPN that all operates from the HTML5 browser.
+
+
+# **Full Tunnel**
+
+In the Client-to-site VPN explanation, the host had a VPN tunnel to a VPN concentrator and that dropped of all of that traffic onto the corporate network. But there may be times when this host needs to communicate with devices that are elsewhere on the internet. If that VPN is configured to be a full tunnel, then all of the traffic sent to the corporate network would be sent over that tunnel and any traffic that needed to go elsewhere on the internet would first need to go to the VPN concentrator at the corporate network and then be redirected to the devices out on the internet.
+
+# **Split Tunnel**
+
+With split tunnel the VPN administrator can determine what traffic is sent over the VPN and what traffic could be sent outside of the scope of the VPN.
+
+This allows the host to communicate without using any resources located on the VPN concentrator at the corporate network.
+
+# **Remote Desktop Connection**
+
+This allows you to be in one location but be able to see and control the desktop that's on a remote device.
+You can remote a Windows device even though you might be using a completely different operating system.
+
+If you are using a remote desktop on a Linux or a Mac OS device, then you're probably using VNC (Virtual Network Computing). This uses RFB, or the remote frame buffer protocol, to be able to share the screen and control the remote desktop.
+
+# **Remote Desktop Gateway**
+
+In an enterprise environment, you may need a secure gateway to provide access to these remote desktops.
+
+To provide this functionality you might have remote desktop clients communicating to a centralized remote desktop gateway over SSL. This is Secure Socket Layer, or what today we call TLS or transport layer security, allows someone to authenticate to the remote desktop gateway and then be able to conect to remote desktop services that may be on the internal network.
+
+
+![imagem](https://user-images.githubusercontent.com/110473841/220618927-6dc0b199-1f4d-4505-b94c-cb9c7ff6467b.png)
+
+
+In this case the Remote Desktop Gateway is acting as a proxy to all the remote desktop servers.
+
+# **SSH (Secure Shell)**
+
+If you are communication into the terminal session of a remtote device, especially a Mac OS or Linux device, then you're probably using SSH, or secure shell.  
+
+SSH allows you to have the entire communication us secure and encrypted.
+
+
+
+# **Cloud-hosted virtual desktops**
+
+In some environments you may find that the user doesn't have a full sized desktop or laptop computer at their desk. Instead, they have a thin client and they connect to a virtual desktop infrastructure. If you move that VDI to the cloud, you can now have a cloud hosted virtual desktop and be able to access nearly any operating system from your browser. 
+
+And all of these implementations, the communication from your local machine to the cloud based virtual desktop, is all over an encrypted channel very similar to performing a remote desktop connection. This allows you to havea desktop set up  in the cloud that you can then access from a browser but all of that communication will be secure. 
+
 
 
 
