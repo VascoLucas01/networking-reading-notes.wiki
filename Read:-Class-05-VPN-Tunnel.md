@@ -1,5 +1,7 @@
 # **Introduction**
 
+In this section it will be discussed VPNs and the several types of it. All of this Reading was based on the documentation referred in **REFERENCES**.
+
 # **Network-Layer Security: IPsec and Virtual Private Networks**
 
 The IP security protocol, more commonly known as IPsec, provides security at the network layer. IPsec secures IP datagrams between any two network-layer entities, including hosts and routers. As it will soon describe, many institutions (corporations, government branches, non-profit organizations, and so
