@@ -116,14 +116,9 @@ And all of these implementations, the communication from your local machine to t
 
 
 
-
-
-
-
-
-
-
 # **REFERENCES**
 
 1 - https://www.kaspersky.com/resource-center/definitions/what-is-a-vpn
+
+2 -  Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION
 
