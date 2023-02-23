@@ -78,6 +78,6 @@ Besides that, we notice that several fields appearing in the IPv4 datagram are n
 
 # **REFERENCES**
 
-1 - 
+1 - Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION
 
-2 - 
+2 - https://www.geeksforgeeks.org/network-address-translation-nat/
