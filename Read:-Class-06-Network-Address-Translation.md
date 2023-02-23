@@ -33,12 +33,16 @@ Let's now see and understand the difference between different types of IP addres
 # **NAT Types**
 
 > Static NAT
+
 In this, a single unregistered (Private) IP address is mapped with a legally registered (public) IP address i.e, one-to-one mapping between local and global addresses. This is generally used for Web hosting. These are not used in organizations as there are many devices that will need Internet access and to provide Internet access, a public IP address is needed.
 
 > Dynamic NAT
+
 In this type of NAT, an unregistered IP address is translated into a registered (public) IP address from a pool of public addresses. If the IP address of the pool is not free, then the packet will be dropped as only a fixed number of private IP addresses can be translated to public addresses.
 
-> Port Address Translation (PAT) - This is also known as NAT overload. In this, many local (private) IP addresses can be translated to a single registered IP address. Port numbers are used to distinguish the traffic i.e., which traffic belongs to which IP address.
+> Port Address Translation (PAT)
+
+This is also known as NAT overload. In this, many local (private) IP addresses can be translated to a single registered IP address. Port numbers are used to distinguish the traffic i.e., which traffic belongs to which IP address.
 
 
 
