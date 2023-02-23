@@ -32,17 +32,52 @@ Let's now see and understand the difference between different types of IP addres
 
 # **NAT Types**
 
-> Static NAT
+> **Static NAT**
 
 In this, a single unregistered (Private) IP address is mapped with a legally registered (public) IP address i.e, one-to-one mapping between local and global addresses. This is generally used for Web hosting. These are not used in organizations as there are many devices that will need Internet access and to provide Internet access, a public IP address is needed.
 
-> Dynamic NAT
+> **Dynamic NAT**
 
 In this type of NAT, an unregistered IP address is translated into a registered (public) IP address from a pool of public addresses. If the IP address of the pool is not free, then the packet will be dropped as only a fixed number of private IP addresses can be translated to public addresses.
 
-> Port Address Translation (PAT)
+> **Port Address Translation (PAT)**
 
 This is also known as NAT overload. In this, many local (private) IP addresses can be translated to a single registered IP address. Port numbers are used to distinguish the traffic i.e., which traffic belongs to which IP address.
 
+# **IPv6**
+
+In the early 1990s, the Internet Engineering Task Force began an effort to develop a successor to the IPv4 protocol. A prime motivation for this effort was the realization that the 32-bit IPv4 address space was beginning to be used up, with new subnets and IP nodes being attached to the Internet (and being
+allocated unique IP addresses) at a breathtaking rate. To respond to this need for a large IP address space, a new IP protocol, IPv6, was developed.
+
+> **IPv6 Datagram Format**
+
+The most important changes introduced in IPv6 are evident in the datagram format:
+
+* **Expanded addressing capacbilities.** IPv6 increases the size of the IP address from 32 to 128 bits. In addition to unicast and multicast addresses, IPv6 has introduced a new type of address, called an anycast address, that allows a datagram to be delivered to any on of a group of hosts.
+* **A streamlined 40-byte header.** The resulting 40-byte fixed-length header allows for faster processing of the IP datagram by the router.
+* **Flow labeling.** IPv6 has an elusive definition of a flow. **RFC 2460** states that this allows "labeling of packets belonging to particular flows for which the sender requests special handling, such as a non-default quality of service or real-time service".
 
 
+![imagem](https://user-images.githubusercontent.com/110473841/220897193-1a7fd5c3-42c1-4c0f-82d2-10b21dbb13a5.png)
+
+From the figure above:
+* **Version.** IPv6 carries a value of 6 in this field.
+* **Traffic class.** The 8-bit traffic class field, like TOS field in IPv4, can be used to give priority to certain datagrams within a flow, or it can be used to give priority to datagrams from certain applications over datagrams from other applications.
+* **Flow label.** 20-bit field is used to identitfy a flow of datagrams.
+* **Payload length.** This 16-bit value is treated as an unsigned integer giving the number of bytes in the IPv6 datagram following the fixed-lenghth, 40-byte datagram header.
+* **Next header.** This field identifies the protocol to which the contents (data field) of this datagram will be delivered (for example, to TCP or UDP). The field uses the same values as the protocol field in the IPv4 header.
+* **Hop limit.** The contents of this field is decremented by one by each router that forwards the datagram.
+* **Source and destination address.** The various formats of the IPv6 128-bit address are described in RFC 4291.
+* **Data.** This is the payload portion of the IPv6 datagram. When the datagram reaches its destination, the payload will be removed from the IP datagram and passed on to the protocol specified in the next header field.
+
+Besides that, we notice that several fields appearing in the IPv4 datagram are no longer present in the IPv6 datagram:
+* **Fragmentation/reassembly.** IPv6 does not allow for fragmentation and reassembly at intermediate routers. If an IPv6 datagram received by a router is too large to be forwarded over the outgoing link, the router simply drops the datagram and sends a "Packet Too Big" ICMP error message back to the sender. Fragmentation and reassembly is a time-consuming operating; removing this functionality from the routers and placing it squarely in the end systems considerably speeds up IP forwarding within the network.
+* **Header checksum.** Because the transport-layer (for example, TCP and UDP) and link-layer (for example, Ethernet) protocols in the Internet layers perform checksumming, the designers of IP probably felt that this functionality was sufficiently redundant in the network layer that it could be removed. 
+* **Options.**  An options field is no longer a part of the standard IP header. However, it has not gone away. Instead, the options field is one of the possible next headers pointed to from within the IPv6 header. That is, just as TCP or UDP protocol headers can be the next header within an IP packet, so too can an options field. The removal of the options field results in a fixed-length, 40-byte IP header.
+ 
+
+# **REFERENCES**
+
+1 - 
+
+2 - 
