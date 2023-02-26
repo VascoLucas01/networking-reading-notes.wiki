@@ -188,10 +188,119 @@ _Bridges_ are used to divide larger networks into smaller sections. Bridges acco
 
 > **Patch Panel**
 
+A _patch panel_ is a device to which the cables runnning through the walls from the hosts are connected. Then shorter cables called _patch cables_ run from the patch panel to the switch or hub.
+
+> **Power over Ethernet (PoE)**
+
+Many times when installing devices, the device needs to be located far from an available power outlet. On switches that support Power over Ethernet (PoE), the swotch can supply power on the same data cable used to connect to the device. So if you get the device within 100 meters of a switch, you can eliminate the need to install costly power outlets.
+
+**Injectors**
+
+A PoE injector is a device that can be used to provide PoE to a device when the switch does not support PoE. It plugs into the wall; then a line providing data and the PoE is run to the device, and another cable runs to the switch.
+
+**Switch**
+
+Enterprise-grade switches such as Cisco switches can also some equipped with PoE ports. The ports can be set to provide power to the devices connected.
+
+> **Ethernet over Power**
+
+Ehternet over Power is a technology designed to enable the sending of Ethernet frames over the power lines in a facility.
+
+
+# **Network Connectors**
+
+> **Local Connector (LC)**
+
+![imagem](https://user-images.githubusercontent.com/110473841/221412418-ed137d35-3588-45ca-a2df-96b9aa50d845.png)
+
+> **Straight Tip Connector (ST)**
+
+![imagem](https://user-images.githubusercontent.com/110473841/221412551-4713ec33-acf4-4698-a80e-e4985a50edba.png)
+
+> **Subscriber Connector (SC)**
+
+![imagem](https://user-images.githubusercontent.com/110473841/221412591-db516d2f-8295-4183-8f56-3f7782d256ac.png)
+
+> **MT-RJ or Mechanical Transfer Register Jack**
+
+![imagem](https://user-images.githubusercontent.com/110473841/221412622-de46d1a6-8d9e-4890-8b8f-022af5cf29db.png)
+
+> **Fiber Optics**
+
+There's all sorts of physics that go into the idea of making sure the optimal amount of light is getting from the beginning to the very end of the connection.
+
+Return loss is how much light is reflected back to the source and thereby creating an inefficiency in the amount of light that you're able to send to the other side.
+
+To be able to minimize the amount of return loss, we have different connectors that we might use:
+
+**UPC connector**
+
+Ultra-polished connector where the ferrules are connecting together at a 0-degree angle.
+
+**APC connector**
+
+Angled polished connector, because there is a very slight 8-degree angle between the connector types.
+
+> **RJ-11**
+
+An RJ-11 is a standard connector for a telephone line and is used to connect a computer modem to a phone line.
+
+> **RJ-45**
+
+A registered jack (RJ) is a plastic plug with small metal tabs, like a telephone cord plug.  Numbering is used in the naming: RJ-11 has two metal tabs, and RJ-14 has four. RJ-45 has eight tabs and is used for Ethernet 10 BaseT/100 BaseT, 1000Base, and 10GBase networking. The maximum cable lenght is 100 meters but can vary slightly based on the category cabling used.
+
+
+> **F-connector**
+
+This is a coaxial connector. This is the type of connector you will find on a cable modem. And it follows the standards assocaited with DOCSIS or Data Over Cable Service Interface Specification. Many times this is an RG-6 type of coax cable. 
+
+![imagem](https://user-images.githubusercontent.com/110473841/221413487-ed2a5ec7-d936-4653-aab2-b29fb9fe2bdc.png)
+ 
+# **Ehternet Standards**
+
+* **10BASE-T**
+* **100BASE-TX**
+* **1000BASE-T**
+* **10GBASE-T**
+* **40GBASE-T**
+* **100BASE-FX**
+* **100BASE-SX**
+* **1000BASE-SX**
+* **1000BASE-LX**
+* **10GBASE-SR**
+* **10GBASE-LR**
+
+Taking as an example the 10BASE-T, the 10 would be for 10-megabit, the BASE would be for the baseband technology that's used on that wire, and generally, you'd see a T or a TX at the end to specify that that is a twisted pair.
+
+> **Cat 5**
+
+Cat 5 transmits data at speeds up to 100 Mbps and was used with Fast Ethernet (operating at 100 Mbps) with a transmission range of 100 meters. It contains four twisted pairs of copper wire to give the most protection. Although it had its share of popularity (it's used primarily for 10/100 Ethernet working), it is now an outdated standard. Newer implementations use the 5e standard.
+
+> **Cat 5e**
+
+Cat 5e transmits data at speeds up to 1 Gbps (1000Mbps). Category 5e cabling can be used up to 100 meters, depending on the implementation and standard used and provides a minimum of 100 MHz of bandwidth. It also contains four twisted pairs of copper wire, but they're phusically separated and contain more twists per foot than Category 5 to provide maximum interference protection.
+
+> **Cat 6**
+
+Cat 6 transmits data at speeds up to 10 Gbps, has a minimum of 250 MHz of bandwidth, and specifies cable lenghts up to 100 meters (using Cat 6a). It contains four twisted pairs of copper wire and is used in 10GBaseT networks. Category 6 cable typically is made up of four twisted pairrs of cooper wire,  but its capabilities far exceed those of other cable types. Category 6 twisted pair uses a longitudinal separator, which separates each of the four pairs from each other and reduces the amount of crosstalk possible.
+
+> **Plenum**
+
+Plenum cable is a specific type of cable that is rated for use in plenum spaces - those spaces in a building used for heating and air-conditioning systems. Most cable cannot be used in the plenum because of the danger of the fire (or the fumes the cable give off as they burn). While it is more expensive, plenum calbe is fire-rated and meets the necessary standards, which makes it acceptable to use in these locations. It replaces PVC with a Teflon-like material.
+
+> **Shielded Twisted Pair**
+
+Shielded twisted pair (STP) differs from unshielded twisted pair (UTP) onli in the preence of the shielding, which resembles aluminum foil directly beneath the outer insulation. The shielding adds to the cost of the cable, eliminates interference from the outside the cable and as a rule of thumb based on current prices is that STP is 30 percent more expensive than ITP for the same length of cable. 
+
+> **Unshielded Twisted Pair**
+
+Unshielded twisted pair (UTP) is the most populat twisted-pair cabling in use and should be used in any scenario where external interference is not an issue.
 
 
 
-# 
+
+
+
 
 # **REFERENCES**
 
@@ -202,3 +311,14 @@ _Bridges_ are used to divide larger networks into smaller sections. Bridges acco
 3 - https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-architectures-n10-008/
 
 4 - https://www.google.com/search?q=traffic+flows+:+North-South+and+East-West+traffic&client=firefox-b-d&sxsrf=AJOqlzXziQcY-KEqsXZc6UAKh-yxKEzlXw:1677410050377&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjq5Mexh7P9AhXrRKQEHYk6DCkQ_AUoAXoECAEQAw&biw=1280&bih=559&dpr=1.5#imgrc=HtzEjxqpZR2k5M
+
+5 - https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-connectors-2/
+
+6 - https://www.professormesser.com/network-plus/n10-008/n10-008-video/ethernet-standards-n10-008/
+
+7 - A+ Complete Review Guide, Network+
+
+**THINGS THAT I WANT TO KNOW MORE ABOUT**
+***
+
+What is the main difference between a switch and a bridge?
