@@ -3,7 +3,7 @@
 In recent years, Internet companies such as Google, Microsoft, Facebook, and Amazon (as well as their counterparts in Asia and Europe) have built massive data centers, each housing tens to hundreds of thousands of hosts, and concurrently supporting many distinct cloud applications (e.g., search, e-mail,
 social networking, and e-commerce). Each data center has its own data center network that interconnects its hosts with each other and interconnects the data center with the Internet. 
 
-In fact, there are many ways to design a network and in this **Read** it wil be discussed the three-tier architecture, software defined networking, spine and leaf configurations, the difference between north-sout traffic, network devices, connectors and standards..
+In fact, there are many ways to design a network and in this **Read** it wil be discussed the three-tier architecture, software defined networking, spine and leaf configurations, the difference between north-sout traffic, network devices, connectors and standards.
 
 # **Three-Tier Architecture or Three-Layered Hierachical Model**
 
