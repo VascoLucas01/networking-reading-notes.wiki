@@ -36,7 +36,7 @@ Let's see the figure below:
 5. Records in Accounting Database
 6. Approval to laptop
 
-# **What is Defense in Depth**
+# **What is Defense in Depth?**
 
 Defense in Depth is an approach to cybersecurity in which a series of defensive mechanisms are layered in order to protect valuable data and information.
 
