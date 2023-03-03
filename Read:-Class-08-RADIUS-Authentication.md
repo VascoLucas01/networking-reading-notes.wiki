@@ -1,6 +1,6 @@
 # **Introduction**
 
-In this **Read** it will be addressed what is the AAA framework and its functionality and the RADIUS authentication.
+In this **Read** it will be addressed what is the AAA framework and its functionality and the RADIUS authentication. Futhermore, it will be also addressed what is Defense in Depth.
 
 # **AAA framework**
 
@@ -36,6 +36,16 @@ Let's see the figure below:
 5. Records in Accounting Database
 6. Approval to laptop
 
+# **What is Defense in Depth**
+
+Defense in Depth is an approach to cybersecurity in which a series of defensive mechanisms are layered in order to protect valuable data and information.
+
+Relies on the military rule that it is far more difficult for an adversary to overcome a complex and multi-layered security framework that to infiltrate a single barrier. Defense inside, outside, and in between limits the likelihood that intruders will succeed.
+
+A well-structured methodology of this sort can likewise help executives and security teams discover users who attempt to compromise a device, server, security system, or other barrier.
+
+With Defense in Depth, security layers would include threat detection, antivirus programming, firewalls, anti-spyware programs, complex passwords, multi-factor authentication (MFA), and biometric authentication.
+
 
 # **REFERENCES**
 
@@ -46,6 +56,10 @@ Let's see the figure below:
 3 - https://www.youtube.com/watch?v=i0l6UCiybRI
 
 4 - https://www.professormesser.com/network-plus/n10-008/n10-008-video/defense-in-depth-n10-008/
+
+5 - https://www.forcepoint.com/cyber-edu/defense-depth
+
+6 - https://www.hypr.com/security-encyclopedia/defense-depth
 
 
 
