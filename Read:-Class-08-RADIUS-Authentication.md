@@ -1,5 +1,7 @@
 # **Introduction**
 
+In this **Read** it will be addressed what is the AAA framework and its functionality and the RADIUS authentication.
+
 # **AAA framework**
 
 AAA stands for Authentication, Authorization and Accounting. It is a fundamental security framework for controlling a user's access to a network, determining access levels or users privileges based on policies and user identity, and keeping track of the user's activities.
