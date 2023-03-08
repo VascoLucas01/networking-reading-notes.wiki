@@ -1,5 +1,7 @@
 # **Introduction**
 
+Here, in this **Read** it will be addressed the concepts of Virtual Private Cloud, Private Cloud and Public Cloud.
+
 # **What is a virtual private cloud (VPC) ?**
 
 A virtual private cloud (VPC) is a secure, isolated private cloud hosted within a public cloud. VPC customers can run code, store data, host websites, and do anything else they could do in an ordinary private cloud, but the private cloud is hosted remotely by a public cloud provider. VPCs combine the scalability and convenience of public cloud computing with the data isolation of private cloud computing.
