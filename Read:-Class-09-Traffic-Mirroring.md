@@ -88,6 +88,8 @@ https://www.pbs.org/video/frontline-room-641a/
 
 2 - https://accedian.com/blog/capture-network-traffic-span-vs-tap/
 
+3 - https://pt.wikipedia.org/wiki/Sala_641A#/media/Ficheiro:Room_641A_exterior.jpg
+
 
 
 
