@@ -12,9 +12,7 @@ Windows domains provide network administrators with a way to manage a large numb
 
 > **Domain Controllers**
 A Domain Controller are servers that manage authentication and authorization in a Windows domain. They are responsible for managing user accounts, groups, and computer accounts within the domain.
-
 Here are some examples of domain comtrollers:
-
 * **Active Directory Domain Services (AD DS)**
 * **Samba**
 * **FreeIPA**
