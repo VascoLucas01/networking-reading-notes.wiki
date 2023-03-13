@@ -16,12 +16,82 @@ Here are some examples of domain comtrollers: **Active Directory Domain Services
 
 Domains are generally made up of computers on the same local network. However, computers joined to a domain can continue communicating with their domain controller over VPN or internet connection. This allows businesses and schools to remotely manage laptops they provide to their employees and students.
 
-> **Domain Controllers**
--> In fact, the question it is important that it is possible the existence of multiple Domain Controllers, but the question is "Why multiple Domain Controllers?". This existence provides fault tolerance and the critical data is replicated between the DCs.
+> **Domain Controllers.**
+In fact, it is important to notice that it is possible the existence of multiple Domain Controllers, but the question is "Why multiple Domain Controllers?". This existence provides fault tolerance and the critical data is replicated between the DCs.
+
+When a computer is joined to a domain, it doesn't use its own local user accounts. User accounts and passwords are managed on the domain controller. When you log into a computer on that domain, the computer authenticates your user account name and password with the domain controller. This means you can log in with the same username and password on any computer joined to the domain.
+
+Network administrators can change group policy settings on the domain controller. Each computer on the domain will get these settings from the domain controller and they'll override any local settings users specify on their computers. All the settings are controlled from a single place. This also "locks down" the computers. You probably won't be allowed to change many system settings on a computer joined to a domain.
+
+Because domain aren't intended for home users, only a computer running Professional or Enterprise version of Windows can be joined to a domain. 
+
+# **Workgroups vs. Domains**
+
+Every Windows computer not joined to a domain is part of a workgroup. A workgroup is a group of computers on the same local network. Unlike on a domain, no computer on a workgroup has control over any other computer. A workgroup doesn't require a passwork either.
+
+# **DNS - The Internet's Directory Service**
+
+Just as humans that can be identified by their social security number, citizen card or by their name, so too can Internet hosts. One identifier for a host is its **hostname**. Hostnames - such as www.facebook.com, www.google.com - are mnemonic and are therefore appreciated by humans. However, hostnames provide little, if any, information about the location within the Internet of the host. Furthermore, because hostnames can consist of variable-lenght alphanumeric characters, they would be difficult to process by routers. For these reason, hosts are also identified by so-called **IP addresses**.
+
+We discuss IP addresses in some detail in a previous **Read**, but it is useful to say brief words about them now. An IP address consists of four bytes and has a rigid hierarchical structure. An IP address looks like 121.7.106.83, where each period separates one of the bytes expressed in decimal notation from 0 to 255. An IP address is hierarchical because as we scan the address from left to right, we obtain more and more specific information about where the host is located in the Internet.
+
+# **Services provided by DNS**
+
+We have just seen there are two ways to identify a host - by a hostname and by an IP address. People prefer the more mnemonic hostname identifier, while routers prefer fixed-length, hierarchically strutured IP address. In order to reconcile these preferences, we need a directory service that translates hostnames to IP addresses. This is the main task of the Internet's **domain name system (DNS)**. The DNS is a distributed database implemented in a hierarchy of **DNS servers**, and an application-layer protocol that allows hosts to query the distributed database. The DNS protocol runs over UDP and uses port 53.
+
+All this process of translating hostnames into IP addresses takes time, but, fortunately, the desired IP address is often cached in a "nearby" DNS server, which helps to reduce DNS network traffic as well as the average DNS delay.
+
+DNS provides a few other important services in addition to translating histnames to IP addresses:
+
+* **Host aliasing**
+* **Mail server aliasing**
+* **Load distribution**
+
+A simple design for DNS would have one DNS server that contains all the mappings. In this centralized design, clients simply directs all queries to the single DNS server, and the DNS server responds directly to the querying clients. Although the simplicity of this design is attractive, it is inappropriate for today's Internet, with its vast (and growing) number of hosts. The problemas with a centralized design include:
+
+* **A single point of failure**
+* **Traffic volume**
+* **Distant centralized database**
+* **Maintenance**
+
+In summary, a centralized database in a sigle DNS server simply doesn't scale. Consequently, the DNS is distributed by design.
+
+So, in order to deal with the issue of scale, the DNS uses a large number of servers, organized in a hierarchical fashion and distributed around the world. No single DNS server has all of the mappings for all of the hosts in the Internt. Instead, the mappings are distributed across the DNS servers. To a first approximation, there are three classes of DNS servers - root DNS servers, top-level domain (TLD) DNS servers, and the authoritative DNS servers - organized in the figure below.
+
+![imagem](https://user-images.githubusercontent.com/110473841/224728563-4b3a622f-a7a1-4f70-ab63-54ff2d6c3e7e.png)
+
+* **Root DNS servers.** Root name servers provide the IP addresses of the TLD servers.
+
+* **Top-level domain (TLD) servers.** For each of the top-level domains - top-level domains such as com, org, net, edu and all of the country top-level domains such as pt, uk, fr - there is TLD server. TLD servers provide the IP addresses for authoritative DNS servers.
+
+* **Authorative DNS servers.** Every organization with publicly accessible hosts on the Internet must provide publicly accessible DNS records that map the names of those hosts to IP addresses. An organization's authoritative DNS server houses these DNS records.
+
+The root, TLD, and authoritative DNS servers all belong to the hierarchy of DNS servers. There is another important type of DNS server called the **local DNS server**. A local DNS server does not strictly belong to the hierarchy of servers but is nevertheless central to the DNS architecture. Each ISP - such as a residential ISP or an institutional ISP - has a local DNs server. When a host connects to an ISP, the ISP provides the host with the IP addresses of one or more of its local DNS servers.
 
 
 
+# **DNS Caching**
+
+Our discussion thus far has ignored **DNS caching**, a critically important feature of the DNS system. In truth, DNS extensively exploits DNS caching in order to improve delay performance and to reduce the number of DNS messages ricocheting around the Internet. The idea behind DNS caching is very simple. In a query chain, when a DNS server receives a DNS reply, it can cache the mapping in its local memory. 
+
+# **DNS Records and Messages**
+
+The DNS servers that together implement the DNS distributed database store **resource records (RRs)**, including RRs that provide hostname-to-IP address mappings. Each DNS reply message carries one or more resources records.
+
+A resource record is a four-tuple that contains the following fields:
+
+![imagem](https://user-images.githubusercontent.com/110473841/224735175-8dd1370b-bacc-4cf9-94e1-3646e1435e4b.png)
+
+TTL is the time to live of the resource record; it determines when the resource record shoulb be remove from a cache. The meaning of Name and Value depend on Type:
+
+* If type=A, then Name is a hostname and Value is the Ip address for the hostname. Thus, a Type A record provides the standard hostname-to-IP address mapping. As an example, (relay1.bar.foo.com, 145.37.93.126, A) is a Type A record.
+
+* If Type=NS, then NAme is a domain (such as foo.com) and Value is the hostname of an authoritative DNS server that knows how to obtain the IP addresses for hosts in the domain. This record is used to route DNS queries further along in the query chain. As an example, (foo.com, dns.foo.com, NS) is a Type NS record.
+
+* If 
 
 # **References**
 
 1 - https://www.howtogeek.com/194069/what-is-a-windows-domain-and-how-does-it-affect-my-pc/
+
+2 - Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION
