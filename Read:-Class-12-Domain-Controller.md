@@ -115,16 +115,16 @@ DNS could potentially be attacked in other ways. In a man-in-the-middle attack o
 In summary, DNS has demonstrated itself to be surprisingly robust against attacks. To date, there hasn't been an attack that has successfully impeded the DNS service."
 
 > **Famous DNS Attacks Type**
-1. DNS Cache Poisoning Attack
-2. Distributed Reflection Denial of Service (DRDoS)
-3. DNS Hijacking
-4. Phantom Domain Attack
-5. SYN Flood Attacks
-6. Random Subdomain Attack
-7. DNS Tunneling
-8. DNS Flood Attack
-9. Domain Hijacking
-10. Botnet-based Attacks
+> 1. DNS Cache Poisoning Attack
+> 2. Distributed Reflection Denial of Service (DRDoS)
+> 3. DNS Hijacking
+> 4. Phantom Domain Attack
+> 5. SYN Flood Attacks
+> 6. Random Subdomain Attack
+> 7. DNS Tunneling
+> 8. DNS Flood Attack
+> 9. Domain Hijacking
+> 10. Botnet-based Attacks
 
 # **References**
 
