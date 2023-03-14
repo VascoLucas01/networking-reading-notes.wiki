@@ -88,7 +88,19 @@ TTL is the time to live of the resource record; it determines when the resource 
 
 * If Type=NS, then NAme is a domain (such as foo.com) and Value is the hostname of an authoritative DNS server that knows how to obtain the IP addresses for hosts in the domain. This record is used to route DNS queries further along in the query chain. As an example, (foo.com, dns.foo.com, NS) is a Type NS record.
 
-* If 
+* If Type=CNAME, then Value is canonical hostname for the alias hostname Name. This record can provide querying hosts the canonical name for a hostname. As an example, (foo.com, relay1.bar.foo.com, CNAME) is a CNAME record.
+
+* If Type=MX, then Value is the canonical name of a mail server that has an alias hostname Name. As an example, (foo.com, mail.bar.foo.com, MX) is an MX record. Mx records allow the hostnames of mail servers to have simple aliases.
+
+If a DNS server is authorative for a particular hostname, then the DNS server will contain a Type A record for the hostname. (Even if the DNS server is not authorative, it may contain a Type A record in its cache.) If a server is not authorative for a hostname, then the server will contain a Type NS record for the domain that includes the hostname; it will also contain a Type A that provides the IP address of the DNS server in the Value field of the NS record. As an example, suppose an edu TLD server is not authorative for the host gaia.cs.umass.edu. Then this server will contain a record for a domain that includes the host gaia.cs.umass.edu., for example, (emass.edu, dns.umass.edu, NS). The edu TLD server would also contain a Type A record, which maps the DNS server dns.umass.edu to an IP address, for example, (dns.umass.edu, 128.119.40.111, A).
+
+# **DNS Messages**
+
+There are only two kinds of DNS messages, DNS query and DNS reply. Furthermore, both query and reply messages have the same format, as shown below.
+
+![imagem](https://user-images.githubusercontent.com/110473841/224955222-0711ab3a-076b-412b-8393-f4e2c470e4c6.png)
+
+#  
 
 # **References**
 
