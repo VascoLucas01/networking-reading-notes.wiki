@@ -139,3 +139,5 @@ When you run the "dig" command followed by a domain name, it will query the DNS 
 1 - https://www.howtogeek.com/194069/what-is-a-windows-domain-and-how-does-it-affect-my-pc/
 
 2 - Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION
+
+3 - https://cybersecuritynews.com/dns-attacks/
