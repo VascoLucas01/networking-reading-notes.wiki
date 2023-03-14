@@ -100,7 +100,31 @@ There are only two kinds of DNS messages, DNS query and DNS reply. Furthermore, 
 
 ![imagem](https://user-images.githubusercontent.com/110473841/224955222-0711ab3a-076b-412b-8393-f4e2c470e4c6.png)
 
-#  
+#  **FOCUS ON SECURITY**
+
+"We have seen that DNS is a critical component of the Internet infrastructure, with many important services - including the Web and e-mail - simply incapable of functioning without it. We therefore naturally ask, how can DNS be attacked? Is DNS a sitting duck, waiting to be knocked out of service, while taking most Internet applications down with it?
+
+The first type of attack that comes to mind is a DDoS bandwidth-flooding attack against DNS servers. For example, an attacker could attempt to send to each DNS root server a deluge of packets, so many that the majority of legitimate DNS queries never get answered. Such a large-scale DDoS attack against DNS root servers actually took place on October 21, 2002. In this attack, the attackers leveraged a botnet to send trunck loads of ICMP ping messages to each of the 13 DNS root IP addresses. 
+
+Fortunately, this large-scale attack cause minimal damage, having little or no impact on users' Internet experience. The attackers did succeed at directing a deluge of packets at the root servers. But many of the DNS root servers were protected by packet filters, configured to always block all ICMP ping messages direscted at the root servers. The protected servers were thus spared and functioned as normal. Furthermore, most local DNS servers cache the IP addresses of top-level-domain servers, allowing the query process to often bypass the DNS root servers.
+
+A pottencially more effective DDoS attack against DNS would be send a deluge of DNS queries to top-level-domain servers, for example, to all the top-level-domain servers that handle the .com domain. It would be harder to filter DNS queries directed to DNS servers; and top-level-domain server are not as easily bypassed as are the root servers. But the severity of such an attack would be partially mitigated by caching in local DNS servers.
+
+DNS could potentially be attacked in other ways. In a man-in-the-middle attack or on-path attack, the attacker intercepts queries from hosts and returns bogus replies. In the DNS poisoning attack, the attacker sends bogus replies to a DNS server, tricking the server into accepting bogus records into its cache. Either of these attacks could be used, for example, to redirect an unsuspecting Web user to the attacker's Web site. These attacks, however, are difficult to implement, as they require intercepting packets or throttling servers.
+
+In summary, DNS has demonstrated itself to be surprisingly robust against attacks. To date, there hasn't been an attack that has successfully impeded the DNS service."
+
+> **Famous DNS Attacks Type**
+1. DNS Cache Poisoning Attack
+2. Distributed Reflection Denial of Service (DRDoS)
+3. DNS Hijacking
+4. Phantom Domain Attack
+5. SYN Flood Attacks
+6. Random Subdomain Attack
+7. DNS Tunneling
+8. DNS Flood Attack
+9. Domain Hijacking
+10. Botnet-based Attacks
 
 # **References**
 
