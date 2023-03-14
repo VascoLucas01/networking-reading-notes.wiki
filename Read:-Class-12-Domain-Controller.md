@@ -1,5 +1,7 @@
 # **Introduction**
 
+In this **Read** it will be addressed the difference and understanding of a domain and a workgroup. Additionally, it will be a discussed how DNS works.
+
 # **What is a Windows Domain and How does it affect my PC?**
 
 Windows domains are typically used on large networks - corporate networks, school networks, and government networks. They aren't something you'll encounter at home unless you have a laptop provided by your employer or school.
@@ -125,6 +127,12 @@ In summary, DNS has demonstrated itself to be surprisingly robust against attack
 > 8. DNS Flood Attack
 > 9. Domain Hijacking
 > 10. Botnet-based Attacks
+
+# **Dig tool**
+
+The "dig" command is a network administration tool used to perform DNS (Domain Name System) lookups. It is available on most Unix-like systems, including Linux and macOS.
+
+When you run the "dig" command followed by a domain name, it will query the DNS server for information about that domain name, such as its IP address or DNS records.
 
 # **References**
 
