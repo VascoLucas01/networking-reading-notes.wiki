@@ -12,3 +12,17 @@ A Group Policy Object is a group of settings that are created using the Microsof
 
 The order in which GPOs are processed affects what settings are applied to the computer and user. The order that GPOs are processed is known as LSDOU, which stands for local, site, domains, and organizational unit.
 
+# **Should you use Group Policy?**
+
+GPOs, for example, can help you implement a policy of least privilege where your users only have the permissions they require to do their job. They can do this through disabling Local Administrator rights globally in your network and grating admin privilieges to individuals or groups based on their roles.
+
+Group Policies can be used in numerous ways to bolster security, including disabling outdated protocols, preventing users from making certain changes and more.
+
+# **The benefits of Group Policy for data security**
+
+* **Password Policy.** Many organizations are operating with relaxed password policies, with many users often having passwords set to never expire. Passwords that aren't regularly rotated, are too simple or use common passphrases are at risk of being hacked through brute force. GPOs can be used to establish password lenght, complexity and other requirements.
+
+* **Systems Management.** GPOs can be used to simplify tasks that are at best mundane and at worst critically time-consuming. You can save yourself hours and hours of time configuring the environment of new users and computers joining your domain by using GPOs to apply a standardized, universal one.
+
+* **Health Checking.** GPOs can be used to deploy software updates and system patches to ensure your environment is healthy and up-to-date against the latest security threats.
+
