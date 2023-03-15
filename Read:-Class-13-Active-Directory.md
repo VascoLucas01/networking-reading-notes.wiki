@@ -72,3 +72,5 @@ From a mobility aspect, DHCP does have one very significant shortcoming. Since a
 
 1 - https://www.cyberark.com/what-is/active-directory/
 
+2 - Computer Networking, "A Top-Down Approach", KUROSE ROSS, SEVENTH EDITION
+
