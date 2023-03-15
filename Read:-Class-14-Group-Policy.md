@@ -26,3 +26,13 @@ Group Policies can be used in numerous ways to bolster security, including disab
 
 * **Health Checking.** GPOs can be used to deploy software updates and system patches to ensure your environment is healthy and up-to-date against the latest security threats.
 
+# **Wireless Standards**
+
+When we talk about a wireless network, we're often talking about one that is the IEEE LAN/MAN Standard from the 802.11 Standard Commitee. This commitee is in charge of maintaining all of the standards for wireless communication on our local area networks, and they create new versions of these all the time. If you see the trademark that says Wi-Fi, we are referring specifically to these 802.11 standards, and the Wi-Fi Alliance is a group that handles the interoperability testing for all of the devices that need to connect to an 802.11 network.
+
+> **History of 802.11**
+> * In 802.11 (1997)
+# **References**
+
+1 - https://www.professormesser.com/network-plus/n10-008/n10-008-video/wireless-standards-n10-008/
+
