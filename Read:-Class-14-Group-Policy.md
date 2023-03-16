@@ -59,6 +59,73 @@ The 802.11x are specifications that allow a total functionality of wireless netw
 * **802.11p.** Vehicles' communication at 5.9 GHz
 * **802.11ad.** Communication at 6 GHz, 7 GHz (teotheoretically)
 
+# **802.11 technologies**
+
+You commonly see 802.11 networks operating at either 2.4 GHz or 5 GHz or sometimes both. 
+
+However, instead of using the specific frequency we tend to refer to these sections of frequencies used by our wireless networks as channels. These frequency groups are numbered and assigned by the IEEE. So if you using a 2.4 GHz network and you're referring to channel 6, then it's always going to be the same channel 6 across all IEEE 802.11 2.4 GHz devices. Some of these channels overlap with each other and that's why we'll often say that it's best if we can use frequencies on multiples access points that do not overlap or conflict with each other.
+
+These ranges of frequencies that we are able to use are dependent on the channel width. This is sometimes referred as the bandwidth. On 802.11 networks, you often see 20 MHz, 40 MHz, 80 MHz and 160 MHz bandwidths.
+
+# **Band selection and bandwidth**
+
+Here's what we mean when we talk about the bandwidths and the number of frequencies available in the 2.4 GHz and 5 GHz range.
+
+![imagem](https://user-images.githubusercontent.com/110473841/225636739-e8d522bb-c548-47b9-be3b-2205f005e0c8.png)
+
+There are three non-overlapping channels (channels 1, 6 and 11). They are grouped in 20 MHz blocks. 
+
+When we introduced the 5 GHz range, we also introduced a large number of available frequencies. Not only are we using these 20 MHz chanells, but some  of these wireless standards allow us to use larger bandwidths, such as the 40 MHz bandwidth, 80 MHz and 160 MHz.
+
+# **Independent basic service set (IBSS)**
+
+802.11 supports the ability for two stations to communicate directly to each other without using any type of access point. 
+
+> **Ad hoc.** Created for a particular purpose withour any previous planning; without an AP.
+
+# **SSID and BSSID**
+
+When you're connecting to a wireless network, you'll notice there's usually a name that's listed in the OS. The wireless name is referred to as an SSID or Service Set Identifier.
+
+BSSID, or Basic Service Set Identifier, is the physical address or the media access control address of this wireless access point.
+
+> **ESSID.** The network name shared accross access points; Extended Service Set Identifier.
+
+# **Counting antennas**
+
+New technologies were added to 802.11n, 802.11ac, and 802.11ax.
+* Send multiple streams of information over the same frequency at the same time
+* 802.11n - MIMO
+* 802.11ac - Downstream MU-MIMO
+* 802.11ax - Downstream and upstream MU-MIMO
+
+To be able to send and receive information simultaneously, we need to have the proper number of antennas and support the propoer number of streams. If you are looking ata wireless device, you may see that it supports 2x2:2 or 3x3:3 or 4x4:4. The first number refers to the number of antennas on the access point, we put an 'x' and then we refer to the number os antennas on the client. And then after the colon are the total number of streams supported for that device.
+
+# **Securing a wireless network**
+
+If you're using a wireless network in your company, then you're probably sending sensitive information over that network all the time. This means that we need to limit the people who might have access to that wireless network to provide the confidentiality we need to secure all of our data. This means that we’ll need to authenticate users before granting them access to the wireless network.
+
+There’s  a mechanism within the wireless network that ensures the data that was sent is what is being properly received on the other side. This is commonly referred to as a Message Integrity Check, or an MIC.
+
+# **WPA (Wi-Fi Protected Access)**
+
+One type of encryption you might find on a legacy wireless device is WPA. This is WPA without a number after it. This was the original version of Wi-Fi Protected Access. And it was introduced in 2002 as a replacement for WEB, or Wired Equivalent Privacy. We found significant cryptographic vulnerabilities in the WEB. We immediately removed it from our networks. And we replaced it with WPA.
+
+# **Wireless encryption**
+
+The problem with wireless networks, of course, is that this is information that’s going over the air. If you happen to know what frequencies are in use and you have the proper equipment, you can grab that information from the air and look at it.
+
+This means that if you want to send something that’s private or personal over this wireless network, you need to encrypt the data so that if someone does intercept that information going over the air, they wouldn’t be able to read anything that they’ve received. You have to have the right encryption key to be able to send and receive information over this wireless network. And we commonly see this implemented on today’s wireless networks using WPA2 and WPA3.
+
+# **WPA2 and CCMP**
+
+WPA2 is Wi-Fi Protected Access version II - And it uses a block mode of encryption called CCMP. CCMP stands for Counter Mode with Cipher Block Chaining Message Authentication Code Protocol. And CCMP uses the AES encryption mechanism for data confidentiality. And it uses CBC-MAC as the Message Integrity Check, or MIC.
+
+# **WPA3 and GCMP**
+
+Wi-Fi Protected Access 3, or WPA3. Instead of using CCMP, WPA3 uses GCMP. This is the Galois/Counter Mode Protocol, which is considered to be a stronger encryption method than the older WPA2. This allows us to encrypt data using AES. It includes a message integrity check. But it includes this with a Galois Message Authentication Code, or GMAC.
+
+
 # **References**
 
 1 - https://www.professormesser.com/network-plus/n10-008/n10-008-video/wireless-standards-n10-008/
