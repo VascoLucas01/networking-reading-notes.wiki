@@ -115,8 +115,39 @@ In some environments you may find that the user doesn't have a full sized deskto
 
 And all of these implementations, the communication from your local machine to the cloud based virtual desktop, is all over an encrypted channel very similar to performing a remote desktop connection. This allows you to havea desktop set up  in the cloud that you can then access from a browser but all of that communication will be secure. 
 
+# **Questions**
+
+* **What is a site-to-site VPN?**
+
+A site-to-site VPN, also known as a router-to-router VPN, is a type of virtual private network that allows two or more geographically separate local area networks (LANs) to be connected securely over the internet. It creates a secure tunnel between the two networks, encrypting all the data that passes through it, and ensuring that only authorized parties can access the information.
+
+A site-to-site VPN is commonly used by businesses with multiple locations to securely connect their networks and share resources such as files, databases, and applications. It is also used by organizations that need to connect their remote workers to their headquarters or other office locations. With a site-to-site VPN, remote users can access the company's resources as if they were physically present in the office.
+
+The setup of a site-to-site VPN involves configuring VPN routers at each end of the connection, which establishes the secure tunnel between the networks. The VPN routers may use various protocols, such as IPsec (Internet Protocol Security) or SSL (Secure Sockets Layer), to encrypt and authenticate the data that passes through the tunnel.
+
+![imagem](https://user-images.githubusercontent.com/110473841/225875201-6e045e4e-6bf1-4f38-b662-75c74012a795.png)
+
+For example, in the figure above, the routers at each end of the connection are labed as pfSense0 and pfSense1, which they establish an IPSec tunnel.
 
 
+* **What is TCP/IP and what is it used for?**
+
+It stands for Transmission Control Protocol/Internet Protocol and is the backbone of the internet. TCP/IP is a set of protocols that establish how data is transmitted and received over the internet. 
+
+TCP is responsible for ensuring that data is transmitted accurately and in the correct order, while IP is responsible for routing the data packets between devices on the internet. TCP/IP is a layered protocol, with each layer responsible for a specific aspect of data transmission.
+
+
+* **What are some popular reasons for using a VPN?**
+
+Some popular reasons are for security and privacy purposes. They allows to transmite data in a secure manner and allows users to connect to the headquarters of the company making it easy for others to intercept and read the data. VPNs help to protect users' online privacy by masking their IP address and location.
+
+* **Explain the difference between the three types of VPNs.**
+
+> **Remote access VPN:** This type of VPN allows users to securely connect to a private network from their laptop from anywhere, such as from home or beach. A remote access VPN typically uses a client application installed on the user's device to establish a secure connection to the VPN server.
+
+> **Intranet-based site-to-site VPN:** This type of VPN is used to connect two or more private networks located in different physical locations. All traffic between the networks is encrypted and transmitted over the public internet.
+
+> **Extranet-based site-to-site VPN:** This type of VPN is similar to an intranet-based site-to-site VPN, but it is used to connect two or more private networks that belong to different organizations or companies. An extranet-based site-to-site VPN allows authorized users from each organization to securely access resources on the other organization's network.
 
 # **REFERENCES**
 
