@@ -78,16 +78,34 @@ Besides that, we notice that several fields appearing in the IPv4 datagram are n
 # **Questions**
 
 
-What is the main purpose for implementing NAT on a network?
+* **What is the main purpose for implementing NAT on a network?**
 
-At what layer of the OSI model does NAT happen?
+Network Address Translation (NAT) is implemented on a network primarily to conserve IP addresses and enable devices on a private network to communicate with devices on the public internet.
 
-What happens to packets when NAT runs out of addresses in the pool of available IPs?
+NAT allows multiple devices on a private network to share a single public IP address, which is assigned to the router or gateway that connects the private network to the internet. This enables organizations to use private IP address ranges (such as 10.0.0.0/8, 172.16.0.0/12, or 192.168.0.0/16) for their internal networks, which helps conserve public IP addresses.
 
-What disadvantage does using NAT pose for routers?
+When a device on the private network sends a request to a device on the internet, NAT translates the private IP address of the sending device to the public IP address of the router or gateway, and vice versa for incoming traffic. This allows the device on the private network to communicate with devices on the internet without exposing its private IP address to the public network.
+
+In addition to address conservation, NAT also provides some level of security by hiding the internal IP addresses of devices on the private network from the public internet, making it harder for attackers to target specific devices.
+
+* **At what layer of the OSI model does NAT happen?**
+
+Network Address Translation (NAT) operates at the Network layer (Layer 3) of the OSI model.
+
+Specifically, NAT is a function that occurs on a router or gateway that connects a private network to the public internet. As data packets leave the private network and traverse the router, the router modifies the source IP address of the packets to its own public IP address.
 
 
- 
+* **What happens to packets when NAT runs out of addresses in the pool of available IPs?**
+
+When Network Address Translation (NAT) runs out of addresses in the pool of available IP addresses, it can no longer assign unique IP addresses to devices on the private network that need to communicate with the public internet.
+
+In this scenario, the NAT device may either drop the packets or use one of several techniques to deal with the shortage of IP addresses.
+
+
+* **What disadvantage does using NAT pose for routers?**
+
+**Increased processing load:** NAT requires the router to modify the IP addresses and port numbers in the headers of data packets as they pass through the router, which can increase the processing load on the router. This can result in slower performance and increased latency, particularly on busy networks with a large number of devices.
+
 
 # **REFERENCES**
 
