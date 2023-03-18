@@ -74,6 +74,15 @@ Besides that, we notice that several fields appearing in the IPv4 datagram are n
 * **Fragmentation/reassembly.** IPv6 does not allow for fragmentation and reassembly at intermediate routers. If an IPv6 datagram received by a router is too large to be forwarded over the outgoing link, the router simply drops the datagram and sends a "Packet Too Big" ICMP error message back to the sender. Fragmentation and reassembly is a time-consuming operating; removing this functionality from the routers and placing it squarely in the end systems considerably speeds up IP forwarding within the network.
 * **Header checksum.** Because the transport-layer (for example, TCP and UDP) and link-layer (for example, Ethernet) protocols in the Internet layers perform checksumming, the designers of IP probably felt that this functionality was sufficiently redundant in the network layer that it could be removed. 
 * **Options.**  An options field is no longer a part of the standard IP header. However, it has not gone away. Instead, the options field is one of the possible next headers pointed to from within the IPv6 header. That is, just as TCP or UDP protocol headers can be the next header within an IP packet, so too can an options field. The removal of the options field results in a fixed-length, 40-byte IP header.
+
+# **Questions**
+
+
+What is the main purpose for implementing NAT on a network?
+At what layer of the OSI model does NAT happen?
+What happens to packets when NAT runs out of addresses in the pool of available IPs?
+What disadvantage does using NAT pose for routers?
+
  
 
 # **REFERENCES**
