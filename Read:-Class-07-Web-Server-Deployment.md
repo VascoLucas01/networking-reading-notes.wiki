@@ -297,8 +297,22 @@ Shielded twisted pair (STP) differs from unshielded twisted pair (UTP) onli in t
 Unshielded twisted pair (UTP) is the most populat twisted-pair cabling in use and should be used in any scenario where external interference is not an issue.
 
 
+# **Questions**
 
 
+* **What are some common use cases for NGINX?**
+
+NGINX is a popular web server and reverse proxy that can also function as a load balancer, HTTP cache, and content delivery network (CDN).
+Some common use cases for NGINX include -> Web serving, load balancing, reverse proxy, etc...
+
+* **How does NGINX handle tasks that could slow down the web server?**
+
+NGINX have and asynchronous architecture, caching and load balacing that helps handling the tasks. The more interesting, for me, is the asynchronous architecture which allows the server to handle multiple requests concurrently without blocking any one connection. This is in contrast to a traditional synchronous architecture, which processes each request sequentially, one at a time.
+
+
+* **Describe, as if to a non-technical friend how to actually pronounce “NGINX”, and why an org might chooose to use it.**
+
+"NGINX" can be pronounced as "engine-ex". The reason an org might choose to use it is because NGINX is a powerful web server that can handle a lot of traffic and perform many different tasks, like serving web pages, handling requests, and load balancing. It's especially useful for large organizations or websites that get a lot of traffic because it can help improve website speed and stability.
 
 
 
