@@ -1,6 +1,6 @@
 # **Introduction**
 
-In this section it will be discussed VPNs and the several types of it. All of this Reading was based on the documentation referred in **REFERENCES**.
+In this section it will be discussed VPNs and the several types of it. All of this **Read** was based on the documentation referred in **REFERENCES**.
 
 # **Network-Layer Security: IPsec and Virtual Private Networks**
 
