@@ -93,8 +93,11 @@ TAP, on the other hand, is a hardware device that connects to a network link and
 In summary, the main differences between SPAN and TAP are:
 
 > SPAN is a feature provided by switches, while TAP is a hardware device.
+
 > SPAN provides a copy of network traffic from one or more switch ports to a SPAN port, while TAP provides a complete copy of the network traffic passing through a link.
+
 > SPAN has some limitations, such as it cannot capture traffic that does not pass through the monitored switch, while TAP provides complete visibility into network traffic.
+
 > SPAN is generally less expensive than TAP, but it may not be sufficient for high-performance or security-sensitive environments.
 
 * **What types of network devices can support network traffic mirroring?**
@@ -106,7 +109,9 @@ Routers, switches, firewalls and load balancers .
 There is a lot of ways that the traffic mirroring can be used for network security, such as:
 
 > **Malware Analysis:** Network traffic mirroring can be used to capture network traffic associated with malware infections. The captured traffic can be analyzed to determine the type and origin of the malware, as well as the behavior of the infected host. This can be useful in developing strategies to prevent future infections and mitigate the impact of current infections.
+
 > **User Activity Monitoring:** Network traffic mirroring can be used to monitor user activity on the network. This can be useful in identifying unauthorized or suspicious activity, such as accessing restricted resources or violating security policies.
+
 > **Intrusion Detection and Prevention:** Network traffic mirroring can be used to feed network traffic to intrusion detection and prevention systems (IDS/IPS) to detect and prevent security threats. By monitoring the network traffic, IDS/IPS can detect unusual patterns of traffic or malicious activity and take appropriate actions to prevent or mitigate the threat.
 
 * **Are there any legal or ethical considerations when using network traffic mirroring?**
@@ -114,7 +119,9 @@ There is a lot of ways that the traffic mirroring can be used for network securi
 Yes, for example:
 
 > **Consent:** In some jurisdictions, it may be required to obtain consent from users before capturing their network traffic. It's important to check the applicable laws and regulations to ensure that you are complying with them.
+
 > **Data Protection:** Capturing network traffic can create a large amount of data, which must be stored, managed, and protected appropriately. You should ensure that you have adequate storage and backup solutions in place, as well as proper security controls to prevent unauthorized access to the captured data.
+
 > **Ethical Considerations:** Network traffic mirroring can be used for both legitimate and illegitimate purposes. It's important to use this tool ethically and responsibly, and not to use it for purposes that violate the privacy or rights of others.
 
 
