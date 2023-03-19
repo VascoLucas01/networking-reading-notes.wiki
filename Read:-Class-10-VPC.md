@@ -30,6 +30,40 @@ A virtual private network (VPN) uses encrytion to create a private network over 
 
 The VPC customer connects via VPN to their VPC, so that data passing into and out of the VPC is not visible to other public cloud users.
 
+# **Questions**
+
+
+* **How can one host within a VPC any services that need to be public?**
+
+If you have a service running on a host within a VPC that needs to be publicly accessible, you can expose it to the internet by setting up a public-facing load balancer or an internet gateway.
+
+It's important to note that exposing a service to the internet can introduce security risks, so it's important to ensure that the service is properly secured and that appropriate security controls are in place. Additionally, it's a good practice to monitor the service and network traffic to identify any potential security issues or performance problems.
+
+* **What are examples of services that would live in the publicly-accessible part of the VPC? The privately-accessible part?**
+
+Publicly accessible services typically include those that need to be accessible from the internet, such as web servers and email servers. These services are usually placed in the public subnet of the VPC, which is connected to the internet through a public-facing gateway, such as an internet gateway. Examples of publicly accessible services in a VPC include:
+
+> Web servers hosting public-facing websites or web applications
+
+> Email servers that allow users to send and receive emails from the internet
+
+
+On the other hand, services that are not intended to be accessed from the internet, such as databases and application servers are typically placed in the private subnet of the VPC. The private subnet is not directly accessible from the internet and can only be accessed through the public subnet using a VPN connection. Examples of services in the private subnet of a VPC include:
+
+> Databases that store sensitive data, such as customer information or financial data
+
+
+* **What are the trade-offs of using a VPC vs traditional infrastructure?**
+
+A VPC, or Virtual Private Cloud, is a type of cloud computing infrastructure that provides a virtualized network environment to customers, allowing them to launch and manage their own resources in a private, isolated section of the cloud. In contrast, traditional infrastructure typically involves the use of physical servers, switches, and other hardware that are owned and managed by the organization itself.
+
+> **Cost:** VPCs may be more cost-effective than traditional infrastructure, since customers only pay for the resources they use. With traditional infrastructure, organizations often have to purchase and maintain their own hardware, which can be expensive.
+
+> **Scalability:** VPCs are generally more scalable than traditional infrastructure, since they allow customers to rapidly provision and de-provision resources as needed. With traditional infrastructure, scaling up typically involves purchasing and installing additional hardware, which can be time-consuming and costly.
+
+> **Control:** Traditional infrastructure provides customers with greater control over their environment, since they own and manage their own hardware. With VPCs, customers may be limited in their ability to customize their environment or may have to rely on the cloud provider for certain functionality.
+
+> **Complexity:** VPCs can be more complex than traditional infrastructure, since they involve the use of virtualized networks and resources. This can require additional expertise and resources to manage effectively. With traditional infrastructure, organizations may have more control over their environment, but may also face greater complexity in terms of hardware maintenance and management.
 
 # **REFERENCES**
 
