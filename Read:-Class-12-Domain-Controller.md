@@ -134,6 +134,36 @@ The "dig" command is a network administration tool used to perform DNS (Domain N
 
 When you run the "dig" command followed by a domain name, it will query the DNS server for information about that domain name, such as its IP address or DNS records.
 
+
+# **Questions**
+
+* **Explain the role of a Domain Controller?**
+
+In general, a domain controller is a server that provides centralized authentication and authorization for resources within a specific domain or network. While this term is most commonly associated with Windows Server environments, other operating systems and directory services may provide similar functionality with different terminology and implementations.
+
+* **What is the benefit of being able to login with the same username and password on any computer joined to the domain? What are the security risks?**
+
+The benefit of being able to login with the same username and password on any computer joined to the domain is that users can easily access their resources and settings, regardless of which computer they are using. This is because the domain controller centrally manages user accounts, which means that user credentials are valid on any computer joined to the domain.
+
+This also simplifies the administration and management of user accounts, as IT staff can easily manage and update user accounts from a central location.
+
+However, this convenience can also pose security risks if user accounts are compromised. If an attacker gains access to a user's credentials, they can potentially access all resources and settings associated with that user across the entire domain. Therefore, it is important to implement strong password policies, two-factor authentication, and other security measures to prevent unauthorized access to user accounts.
+
+* **Describe how group policies are used in domains?**
+
+Group policies are a powerful tool used in domains to centrally manage and configure user and computer settings. Group policies can be applied at various levels within a domain, including at the domain level, or organizational unit (OU) level.
+
+Group policies are used to enforce security settings, such as password complexity requirements. They can also be used to configure user preferences, such as disabling certain programs. Group policies can be used to deploy software, scripts, or updates across the domain, as well as to restrict access to certain resources or features.
+
+Group policies can be created and managed using the Group Policy Management Console (GPMC) on a domain controller or a workstation with the Remote Server Administration Tools (RSAT) installed. Once a policy is created, it can be linked to a specific OU or applied to a specific group of users or computers. Group policies are applied in a specific order, known as the Group Policy processing order, to ensure that conflicting policies are resolved appropriately.
+
+* **In what other ways can you think of that domains could be used beyond what was presented in the reading?**
+
+> **Internet of Things (IoT) device management:** Domains can be used to manage and secure IoT devices, such as sensors and smart devices, in a network environment. This includes managing access control, configuring settings, and monitoring and controlling device behavior.
+
+> **Authentication for cloud services:** Domains can be used to authenticate and authorize access to cloud services, such as Microsoft 365 or Google Workspace. This allows users to access cloud services using the same login credentials they use for on-premises resources, simplifying access management and reducing the need for multiple sets of credentials.
+
+
 # **References**
 
 1 - https://www.howtogeek.com/194069/what-is-a-windows-domain-and-how-does-it-affect-my-pc/
