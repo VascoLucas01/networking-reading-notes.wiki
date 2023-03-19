@@ -1,5 +1,7 @@
 # **Introduction**
 
+In this **Read** it will be address the GPO and some standard wireless concepts.
+
 # **What is Group Policy (GPO) and What role does it play in Data Security?**
 
 A Group Policy is a feature of Windows that facilitates a wide variety of advanced settings that network administrators can use to control the working environment of users and computer accounts in AD. It essencially provides a centralized place for administrators to manage and configure OS, applications and user's settings. When used correctly, can enable you to increase the security of user's computers and help defend against both insider threats and external attacks.
