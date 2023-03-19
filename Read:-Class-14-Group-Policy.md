@@ -1,6 +1,6 @@
 # **Introduction**
 
-In this **Read** it will be address the GPO and some standard wireless concepts.
+In this **Read** it will be addressed the GPO and some standard wireless concepts.
 
 # **What is Group Policy (GPO) and What role does it play in Data Security?**
 
